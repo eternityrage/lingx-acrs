@@ -9779,7 +9779,25 @@
       "american": "spackle",
       "category": "household tools and DIY",
       "generated_at": "2026-11-28T15:19:16.984345"
+    },
+    {
+      "british": "telly",
+      "american": "TV",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-11-28T18:00:08.329646"
+    },
+    {
+      "british": "cheeseboard",
+      "american": "cheese platter",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-11-28T18:00:08.329657"
+    },
+    {
+      "british": "crisps",
+      "american": "potato chips",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-11-28T18:00:08.329659"
     }
   ],
-  "last_updated": "2026-11-28T15:19:16.984346"
+  "last_updated": "2026-11-28T18:00:08.329661"
 }
