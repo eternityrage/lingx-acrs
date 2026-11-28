@@ -9797,7 +9797,25 @@
       "american": "potato chips",
       "category": "leisure and hobbies",
       "generated_at": "2026-11-28T18:00:08.329659"
+    },
+    {
+      "british": "windscreen",
+      "american": "windshield",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-11-28T21:27:50.527574"
+    },
+    {
+      "british": "petrol",
+      "american": "gasoline",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-11-28T21:27:50.527583"
+    },
+    {
+      "british": "roundabout",
+      "american": "traffic circle",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-11-28T21:27:50.527585"
     }
   ],
-  "last_updated": "2026-11-28T18:00:08.329661"
+  "last_updated": "2026-11-28T21:27:50.527586"
 }
