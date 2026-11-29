@@ -9851,7 +9851,25 @@
       "american": "college",
       "category": "school and university",
       "generated_at": "2026-11-29T09:33:50.388329"
+    },
+    {
+      "british": "fresher",
+      "american": "freshman",
+      "category": "school and university",
+      "generated_at": "2026-11-29T15:21:29.847968"
+    },
+    {
+      "british": "hall",
+      "american": "dorm",
+      "category": "school and university",
+      "generated_at": "2026-11-29T15:21:29.847978"
+    },
+    {
+      "british": "canteen",
+      "american": "cafeteria",
+      "category": "school and university",
+      "generated_at": "2026-11-29T15:21:29.847979"
     }
   ],
-  "last_updated": "2026-11-29T09:33:50.388331"
+  "last_updated": "2026-11-29T15:21:29.847981"
 }
