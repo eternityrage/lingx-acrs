@@ -9833,7 +9833,25 @@
       "american": "sneakers",
       "category": "clothing and accessories",
       "generated_at": "2026-11-28T23:27:02.607241"
+    },
+    {
+      "british": "cellar",
+      "american": "basement",
+      "category": "school and university",
+      "generated_at": "2026-11-29T09:33:50.388315"
+    },
+    {
+      "british": "term-time",
+      "american": "school year",
+      "category": "school and university",
+      "generated_at": "2026-11-29T09:33:50.388327"
+    },
+    {
+      "british": "uni",
+      "american": "college",
+      "category": "school and university",
+      "generated_at": "2026-11-29T09:33:50.388329"
     }
   ],
-  "last_updated": "2026-11-28T23:27:02.607243"
+  "last_updated": "2026-11-29T09:33:50.388331"
 }
