@@ -9887,7 +9887,25 @@
       "american": "shopping cart",
       "category": "money, shopping and banking",
       "generated_at": "2026-11-29T18:35:01.650935"
+    },
+    {
+      "british": "biscuit tin",
+      "american": "cookie tin",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-11-29T21:30:36.689846"
+    },
+    {
+      "british": "fancy dress",
+      "american": "costume party",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-11-29T21:30:36.689859"
+    },
+    {
+      "british": "tennis racket",
+      "american": "tennis racquet",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-11-29T21:30:36.689861"
     }
   ],
-  "last_updated": "2026-11-29T18:35:01.650936"
+  "last_updated": "2026-11-29T21:30:36.689863"
 }
