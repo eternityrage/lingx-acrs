@@ -9869,7 +9869,25 @@
       "american": "cafeteria",
       "category": "school and university",
       "generated_at": "2026-11-29T15:21:29.847979"
+    },
+    {
+      "british": "hire purchase",
+      "american": "installment plan",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-11-29T18:35:01.650919"
+    },
+    {
+      "british": "guarantor",
+      "american": "cosigner",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-11-29T18:35:01.650933"
+    },
+    {
+      "british": "shopping basket",
+      "american": "shopping cart",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-11-29T18:35:01.650935"
     }
   ],
-  "last_updated": "2026-11-29T15:21:29.847981"
+  "last_updated": "2026-11-29T18:35:01.650936"
 }
