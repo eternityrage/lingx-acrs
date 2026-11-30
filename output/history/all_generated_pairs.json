@@ -9923,7 +9923,25 @@
       "american": "pantyhose",
       "category": "clothing and accessories",
       "generated_at": "2026-11-29T23:46:59.916804"
+    },
+    {
+      "british": "boarding school",
+      "american": "residential school",
+      "category": "school and university",
+      "generated_at": "2026-11-30T10:43:28.129142"
+    },
+    {
+      "british": "essay",
+      "american": "paper",
+      "category": "school and university",
+      "generated_at": "2026-11-30T10:43:28.129155"
+    },
+    {
+      "british": "tutorial",
+      "american": "recitation",
+      "category": "school and university",
+      "generated_at": "2026-11-30T10:43:28.129157"
     }
   ],
-  "last_updated": "2026-11-29T23:46:59.916806"
+  "last_updated": "2026-11-30T10:43:28.129159"
 }
