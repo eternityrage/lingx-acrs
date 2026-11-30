@@ -9941,7 +9941,25 @@
       "american": "recitation",
       "category": "school and university",
       "generated_at": "2026-11-30T10:43:28.129157"
+    },
+    {
+      "british": "tap",
+      "american": "faucet",
+      "category": "everyday household objects",
+      "generated_at": "2026-11-30T18:51:49.899538"
+    },
+    {
+      "british": "larder",
+      "american": "pantry",
+      "category": "everyday household objects",
+      "generated_at": "2026-11-30T18:51:49.899548"
+    },
+    {
+      "british": "kitchen bin",
+      "american": "trash can",
+      "category": "everyday household objects",
+      "generated_at": "2026-11-30T18:51:49.899549"
     }
   ],
-  "last_updated": "2026-11-30T10:43:28.129159"
+  "last_updated": "2026-11-30T18:51:49.899551"
 }
