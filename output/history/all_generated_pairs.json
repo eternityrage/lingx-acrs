@@ -9959,7 +9959,25 @@
       "american": "trash can",
       "category": "everyday household objects",
       "generated_at": "2026-11-30T18:51:49.899549"
+    },
+    {
+      "british": "petrol station",
+      "american": "gas station",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-11-30T23:10:35.886348"
+    },
+    {
+      "british": "boot sale",
+      "american": "flea market",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-11-30T23:10:35.886356"
+    },
+    {
+      "british": "dual carriageway",
+      "american": "divided highway",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-11-30T23:10:35.886357"
     }
   ],
-  "last_updated": "2026-11-30T18:51:49.899551"
+  "last_updated": "2026-11-30T23:10:35.886359"
 }
