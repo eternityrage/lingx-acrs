@@ -10013,7 +10013,25 @@
       "american": "daycare",
       "category": "baby and parenting",
       "generated_at": "2026-12-01T08:24:11.367783"
+    },
+    {
+      "british": "gardeners' world",
+      "american": "Gardening show",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-01T18:12:53.593357"
+    },
+    {
+      "british": "spade",
+      "american": "shovel",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-01T18:12:53.593366"
+    },
+    {
+      "british": "shears",
+      "american": "pruners",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-01T18:12:53.593367"
     }
   ],
-  "last_updated": "2026-12-01T08:24:11.367785"
+  "last_updated": "2026-12-01T18:12:53.593369"
 }
