@@ -9977,7 +9977,25 @@
       "american": "divided highway",
       "category": "driving, roads and transport",
       "generated_at": "2026-11-30T23:10:35.886357"
+    },
+    {
+      "british": "nappy",
+      "american": "diaper",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-01T04:19:21.270147"
+    },
+    {
+      "british": "cot",
+      "american": "crib",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-01T04:19:21.270161"
+    },
+    {
+      "british": "soother",
+      "american": "pacifier",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-01T04:19:21.270162"
     }
   ],
-  "last_updated": "2026-11-30T23:10:35.886359"
+  "last_updated": "2026-12-01T04:19:21.270164"
 }
