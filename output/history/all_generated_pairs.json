@@ -9995,7 +9995,25 @@
       "american": "pacifier",
       "category": "baby and parenting",
       "generated_at": "2026-12-01T04:19:21.270162"
+    },
+    {
+      "british": "wee-wees",
+      "american": "baby wipes",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-01T08:24:11.367772"
+    },
+    {
+      "british": "pram",
+      "american": "stroller",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-01T08:24:11.367782"
+    },
+    {
+      "british": "nursery",
+      "american": "daycare",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-01T08:24:11.367783"
     }
   ],
-  "last_updated": "2026-12-01T04:19:21.270164"
+  "last_updated": "2026-12-01T08:24:11.367785"
 }
