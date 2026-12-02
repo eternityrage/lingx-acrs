@@ -10049,7 +10049,25 @@
       "american": "vacation pay",
       "category": "workplace and business",
       "generated_at": "2026-12-02T01:50:49.839281"
+    },
+    {
+      "british": "cup match",
+      "american": "tournament",
+      "category": "sports and games",
+      "generated_at": "2026-12-02T07:37:37.946369"
+    },
+    {
+      "british": "boots",
+      "american": "cleats",
+      "category": "sports and games",
+      "generated_at": "2026-12-02T07:37:37.946378"
+    },
+    {
+      "british": "tarmac",
+      "american": "asphalt",
+      "category": "sports and games",
+      "generated_at": "2026-12-02T07:37:37.946380"
     }
   ],
-  "last_updated": "2026-12-02T01:50:49.839283"
+  "last_updated": "2026-12-02T07:37:37.946382"
 }
