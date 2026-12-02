@@ -10103,7 +10103,25 @@
       "american": "checkout",
       "category": "workplace and business",
       "generated_at": "2026-12-02T15:19:48.405175"
+    },
+    {
+      "british": "petrol",
+      "american": "gas",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-02T23:28:15.286644"
+    },
+    {
+      "british": "traffic lights",
+      "american": "stoplights",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-02T23:28:15.286658"
+    },
+    {
+      "british": "roadworks",
+      "american": "construction",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-02T23:28:15.286660"
     }
   ],
-  "last_updated": "2026-12-02T15:19:48.405176"
+  "last_updated": "2026-12-02T23:28:15.286662"
 }
