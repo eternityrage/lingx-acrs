@@ -10085,7 +10085,25 @@
       "american": "shot",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-02T12:02:58.918004"
+    },
+    {
+      "british": "queue",
+      "american": "line",
+      "category": "workplace and business",
+      "generated_at": "2026-12-02T15:19:48.405161"
+    },
+    {
+      "british": "shop floor",
+      "american": "factory floor",
+      "category": "workplace and business",
+      "generated_at": "2026-12-02T15:19:48.405174"
+    },
+    {
+      "british": "cash desk",
+      "american": "checkout",
+      "category": "workplace and business",
+      "generated_at": "2026-12-02T15:19:48.405175"
     }
   ],
-  "last_updated": "2026-12-02T12:02:58.918006"
+  "last_updated": "2026-12-02T15:19:48.405176"
 }
