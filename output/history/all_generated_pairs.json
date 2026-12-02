@@ -10031,7 +10031,25 @@
       "american": "pruners",
       "category": "gardening and outdoors",
       "generated_at": "2026-12-01T18:12:53.593367"
+    },
+    {
+      "british": "bonnet",
+      "american": "hood",
+      "category": "workplace and business",
+      "generated_at": "2026-12-02T01:50:49.839267"
+    },
+    {
+      "british": "salary",
+      "american": "pay",
+      "category": "workplace and business",
+      "generated_at": "2026-12-02T01:50:49.839280"
+    },
+    {
+      "british": "holiday pay",
+      "american": "vacation pay",
+      "category": "workplace and business",
+      "generated_at": "2026-12-02T01:50:49.839281"
     }
   ],
-  "last_updated": "2026-12-01T18:12:53.593369"
+  "last_updated": "2026-12-02T01:50:49.839283"
 }
