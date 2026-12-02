@@ -10067,7 +10067,25 @@
       "american": "asphalt",
       "category": "sports and games",
       "generated_at": "2026-12-02T07:37:37.946380"
+    },
+    {
+      "british": "prescription",
+      "american": "Rx",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-02T12:02:58.917991"
+    },
+    {
+      "british": "pharmacy",
+      "american": "drugstore",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-02T12:02:58.918003"
+    },
+    {
+      "british": "syringe",
+      "american": "shot",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-02T12:02:58.918004"
     }
   ],
-  "last_updated": "2026-12-02T07:37:37.946382"
+  "last_updated": "2026-12-02T12:02:58.918006"
 }
