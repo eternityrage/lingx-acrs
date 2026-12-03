@@ -10175,7 +10175,25 @@
       "american": "conditioner",
       "category": "bathroom and toiletries",
       "generated_at": "2026-12-03T16:09:51.939217"
+    },
+    {
+      "british": "garden spade",
+      "american": "shovel",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-03T19:22:33.688940"
+    },
+    {
+      "british": "water butt",
+      "american": "rain barrel",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-03T19:22:33.688951"
+    },
+    {
+      "british": "lawnmower",
+      "american": "lawn mower",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-03T19:22:33.688953"
     }
   ],
-  "last_updated": "2026-12-03T16:09:51.939219"
+  "last_updated": "2026-12-03T19:22:33.688955"
 }
