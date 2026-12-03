@@ -10121,7 +10121,25 @@
       "american": "construction",
       "category": "driving, roads and transport",
       "generated_at": "2026-12-02T23:28:15.286660"
+    },
+    {
+      "british": "dustbin",
+      "american": "trash can",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-03T06:46:13.995607"
+    },
+    {
+      "british": "council house",
+      "american": "public housing",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-03T06:46:13.995618"
+    },
+    {
+      "british": "bottle bank",
+      "american": "recycling bin",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-03T06:46:13.995619"
     }
   ],
-  "last_updated": "2026-12-02T23:28:15.286662"
+  "last_updated": "2026-12-03T06:46:13.995621"
 }
