@@ -10139,7 +10139,25 @@
       "american": "recycling bin",
       "category": "buildings and architecture",
       "generated_at": "2026-12-03T06:46:13.995619"
+    },
+    {
+      "british": "tin",
+      "american": "can",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-03T12:20:18.645448"
+    },
+    {
+      "british": "caramelised",
+      "american": "caramelized",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-03T12:20:18.645456"
+    },
+    {
+      "british": "frying pan",
+      "american": "skillet",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-03T12:20:18.645457"
     }
   ],
-  "last_updated": "2026-12-03T06:46:13.995621"
+  "last_updated": "2026-12-03T12:20:18.645459"
 }
