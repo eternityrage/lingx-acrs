@@ -10157,7 +10157,25 @@
       "american": "skillet",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-03T12:20:18.645457"
+    },
+    {
+      "british": "bath taps",
+      "american": "faucets",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-03T16:09:51.939202"
+    },
+    {
+      "british": "toilet roll",
+      "american": "toilet paper",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-03T16:09:51.939215"
+    },
+    {
+      "british": "hair conditioner",
+      "american": "conditioner",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-03T16:09:51.939217"
     }
   ],
-  "last_updated": "2026-12-03T12:20:18.645459"
+  "last_updated": "2026-12-03T16:09:51.939219"
 }
