@@ -10229,7 +10229,25 @@
       "american": "sidewalk",
       "category": "street navigation and city life",
       "generated_at": "2026-12-04T14:35:30.187834"
+    },
+    {
+      "british": "banknote",
+      "american": "bill",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-04T18:48:18.424756"
+    },
+    {
+      "british": "current account",
+      "american": "checking account",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-04T18:48:18.424768"
+    },
+    {
+      "british": "cashpoint",
+      "american": "ATM",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-04T18:48:18.424769"
     }
   ],
-  "last_updated": "2026-12-04T14:35:30.187835"
+  "last_updated": "2026-12-04T18:48:18.424771"
 }
