@@ -10193,7 +10193,25 @@
       "american": "lawn mower",
       "category": "gardening and outdoors",
       "generated_at": "2026-12-03T19:22:33.688953"
+    },
+    {
+      "british": "plant pot",
+      "american": "flowerpot",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-04T02:37:24.854649"
+    },
+    {
+      "british": "garden hose",
+      "american": "hose",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-04T02:37:24.854664"
+    },
+    {
+      "british": "compost bin",
+      "american": "compost container",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-04T02:37:24.854665"
     }
   ],
-  "last_updated": "2026-12-03T19:22:33.688955"
+  "last_updated": "2026-12-04T02:37:24.854666"
 }
