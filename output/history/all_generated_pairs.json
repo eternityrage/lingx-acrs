@@ -10211,7 +10211,25 @@
       "american": "compost container",
       "category": "gardening and outdoors",
       "generated_at": "2026-12-04T02:37:24.854665"
+    },
+    {
+      "british": "kerbside",
+      "american": "curbside",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-04T14:35:30.187820"
+    },
+    {
+      "british": "zebra crossing",
+      "american": "crosswalk",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-04T14:35:30.187833"
+    },
+    {
+      "british": "pavement",
+      "american": "sidewalk",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-04T14:35:30.187834"
     }
   ],
-  "last_updated": "2026-12-04T02:37:24.854666"
+  "last_updated": "2026-12-04T14:35:30.187835"
 }
