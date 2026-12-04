@@ -10247,7 +10247,25 @@
       "american": "ATM",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-04T18:48:18.424769"
+    },
+    {
+      "british": "bottle",
+      "american": "baby bottle",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-04T21:44:02.420071"
+    },
+    {
+      "british": "dummy",
+      "american": "pacifier",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-04T21:44:02.420081"
+    },
+    {
+      "british": "weaning",
+      "american": "starting solids",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-04T21:44:02.420082"
     }
   ],
-  "last_updated": "2026-12-04T18:48:18.424771"
+  "last_updated": "2026-12-04T21:44:02.420084"
 }
