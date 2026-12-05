@@ -10337,7 +10337,25 @@
       "american": "soap holder",
       "category": "bathroom and toiletries",
       "generated_at": "2026-12-05T18:40:22.148883"
+    },
+    {
+      "british": "candy floss",
+      "american": "cotton candy",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-05T21:38:20.731876"
+    },
+    {
+      "british": "bangers",
+      "american": "fries",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-05T21:38:20.731887"
+    },
+    {
+      "british": "gigs",
+      "american": "shows",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-05T21:38:20.731889"
     }
   ],
-  "last_updated": "2026-12-05T18:40:22.148885"
+  "last_updated": "2026-12-05T21:38:20.731890"
 }
