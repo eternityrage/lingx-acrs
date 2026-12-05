@@ -10265,7 +10265,25 @@
       "american": "starting solids",
       "category": "baby and parenting",
       "generated_at": "2026-12-04T21:44:02.420082"
+    },
+    {
+      "british": "baking powder",
+      "american": "baking soda",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-05T00:43:36.510543"
+    },
+    {
+      "british": "jam jar",
+      "american": "mason jar",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-05T00:43:36.510556"
+    },
+    {
+      "british": "buns",
+      "american": "rolls",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-05T00:43:36.510558"
     }
   ],
-  "last_updated": "2026-12-04T21:44:02.420084"
+  "last_updated": "2026-12-05T00:43:36.510560"
 }
