@@ -10283,7 +10283,25 @@
       "american": "rolls",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-05T00:43:36.510558"
+    },
+    {
+      "british": "holiday",
+      "american": "vacation",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-05T09:54:37.476605"
+    },
+    {
+      "british": "railway station",
+      "american": "train station",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-05T09:54:37.476616"
+    },
+    {
+      "british": "platform",
+      "american": "train platform",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-05T09:54:37.476617"
     }
   ],
-  "last_updated": "2026-12-05T00:43:36.510560"
+  "last_updated": "2026-12-05T09:54:37.476618"
 }
