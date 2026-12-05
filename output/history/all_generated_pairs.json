@@ -10301,7 +10301,25 @@
       "american": "train platform",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-05T09:54:37.476617"
+    },
+    {
+      "british": "cinema",
+      "american": "movie theater",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-05T15:26:13.706342"
+    },
+    {
+      "british": "chips",
+      "american": "french fries",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-05T15:26:13.706355"
+    },
+    {
+      "british": "programme",
+      "american": "program",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-05T15:26:13.706357"
     }
   ],
-  "last_updated": "2026-12-05T09:54:37.476618"
+  "last_updated": "2026-12-05T15:26:13.706360"
 }
