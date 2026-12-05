@@ -10355,7 +10355,25 @@
       "american": "shows",
       "category": "entertainment and pop culture",
       "generated_at": "2026-12-05T21:38:20.731889"
+    },
+    {
+      "british": "cotton buds",
+      "american": "cotton swabs",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-05T23:54:14.459680"
+    },
+    {
+      "british": "nappy bin",
+      "american": "diaper pail",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-05T23:54:14.459690"
+    },
+    {
+      "british": "soap dispenser",
+      "american": "soap pump",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-05T23:54:14.459692"
     }
   ],
-  "last_updated": "2026-12-05T21:38:20.731890"
+  "last_updated": "2026-12-05T23:54:14.459694"
 }
