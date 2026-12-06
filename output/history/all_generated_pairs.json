@@ -10409,7 +10409,25 @@
       "american": "bike lane",
       "category": "street navigation and city life",
       "generated_at": "2026-12-06T15:28:10.402536"
+    },
+    {
+      "british": "bottle opener",
+      "american": "can opener",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-06T18:35:17.072904"
+    },
+    {
+      "british": "pensioner switch",
+      "american": "three-way switch",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-06T18:35:17.072914"
+    },
+    {
+      "british": "torch",
+      "american": "flashlight",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-06T18:35:17.072916"
     }
   ],
-  "last_updated": "2026-12-06T15:28:10.402537"
+  "last_updated": "2026-12-06T18:35:17.072918"
 }
