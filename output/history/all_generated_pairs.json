@@ -10373,7 +10373,25 @@
       "american": "soap pump",
       "category": "bathroom and toiletries",
       "generated_at": "2026-12-05T23:54:14.459692"
+    },
+    {
+      "british": "cheque",
+      "american": "check",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-06T09:34:36.410883"
+    },
+    {
+      "british": "overdraft",
+      "american": "overdraft protection",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-06T09:34:36.410896"
+    },
+    {
+      "british": "standing order",
+      "american": "automatic payment",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-06T09:34:36.410897"
     }
   ],
-  "last_updated": "2026-12-05T23:54:14.459694"
+  "last_updated": "2026-12-06T09:34:36.410899"
 }
