@@ -10427,7 +10427,25 @@
       "american": "flashlight",
       "category": "everyday household objects",
       "generated_at": "2026-12-06T18:35:17.072916"
+    },
+    {
+      "british": "bills",
+      "american": "invoices",
+      "category": "workplace and business",
+      "generated_at": "2026-12-06T21:33:56.636443"
+    },
+    {
+      "british": "recruitment agency",
+      "american": "staffing agency",
+      "category": "workplace and business",
+      "generated_at": "2026-12-06T21:33:56.636453"
+    },
+    {
+      "british": "car park",
+      "american": "parking lot",
+      "category": "workplace and business",
+      "generated_at": "2026-12-06T21:33:56.636455"
     }
   ],
-  "last_updated": "2026-12-06T18:35:17.072918"
+  "last_updated": "2026-12-06T21:33:56.636456"
 }
