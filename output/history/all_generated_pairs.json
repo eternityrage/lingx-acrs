@@ -10445,7 +10445,25 @@
       "american": "parking lot",
       "category": "workplace and business",
       "generated_at": "2026-12-06T21:33:56.636455"
+    },
+    {
+      "british": "lorry",
+      "american": "truck",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-06T23:59:22.303473"
+    },
+    {
+      "british": "railway",
+      "american": "railroad",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-06T23:59:22.303482"
+    },
+    {
+      "british": "windscreen",
+      "american": "windshield",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-06T23:59:22.303483"
     }
   ],
-  "last_updated": "2026-12-06T21:33:56.636456"
+  "last_updated": "2026-12-06T23:59:22.303485"
 }
