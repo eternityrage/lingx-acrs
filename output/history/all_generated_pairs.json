@@ -10481,7 +10481,25 @@
       "american": "credit card",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-07T10:38:33.155972"
+    },
+    {
+      "british": "hedge cutter",
+      "american": "hedge trimmer",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-07T19:08:43.051709"
+    },
+    {
+      "british": "garden fork",
+      "american": "pitchfork",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-07T19:08:43.051725"
+    },
+    {
+      "british": "weedkiller",
+      "american": "weed killer",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-07T19:08:43.051726"
     }
   ],
-  "last_updated": "2026-12-07T10:38:33.155973"
+  "last_updated": "2026-12-07T19:08:43.051728"
 }
