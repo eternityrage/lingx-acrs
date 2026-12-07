@@ -10463,7 +10463,25 @@
       "american": "windshield",
       "category": "buildings and architecture",
       "generated_at": "2026-12-06T23:59:22.303483"
+    },
+    {
+      "british": "pounds",
+      "american": "dollars",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-07T10:38:33.155961"
+    },
+    {
+      "british": "bacs transfer",
+      "american": "ACH transfer",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-07T10:38:33.155971"
+    },
+    {
+      "british": "charge card",
+      "american": "credit card",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-07T10:38:33.155972"
     }
   ],
-  "last_updated": "2026-12-06T23:59:22.303485"
+  "last_updated": "2026-12-07T10:38:33.155973"
 }
