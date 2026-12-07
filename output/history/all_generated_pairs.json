@@ -10499,7 +10499,25 @@
       "american": "weed killer",
       "category": "gardening and outdoors",
       "generated_at": "2026-12-07T19:08:43.051726"
+    },
+    {
+      "british": "hire purchase",
+      "american": "installment plan",
+      "category": "workplace and business",
+      "generated_at": "2026-12-07T23:40:18.799663"
+    },
+    {
+      "british": "till",
+      "american": "cash register",
+      "category": "workplace and business",
+      "generated_at": "2026-12-07T23:40:18.799677"
+    },
+    {
+      "british": "serviettes",
+      "american": "napkins",
+      "category": "workplace and business",
+      "generated_at": "2026-12-07T23:40:18.799678"
     }
   ],
-  "last_updated": "2026-12-07T19:08:43.051728"
+  "last_updated": "2026-12-07T23:40:18.799680"
 }
