@@ -10571,7 +10571,25 @@
       "american": "power cord",
       "category": "everyday household objects",
       "generated_at": "2026-12-08T12:31:41.278898"
+    },
+    {
+      "british": "plimsolls",
+      "american": "sneakers",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-08T18:06:16.782442"
+    },
+    {
+      "british": "jumper",
+      "american": "sweater",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-08T18:06:16.782456"
+    },
+    {
+      "british": "tights",
+      "american": "pantyhose",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-08T18:06:16.782457"
     }
   ],
-  "last_updated": "2026-12-08T12:31:41.278900"
+  "last_updated": "2026-12-08T18:06:16.782459"
 }
