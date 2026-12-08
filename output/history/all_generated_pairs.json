@@ -10535,7 +10535,25 @@
       "american": "toilet lid",
       "category": "bathroom and toiletries",
       "generated_at": "2026-12-08T03:15:26.944112"
+    },
+    {
+      "british": "mains",
+      "american": "utility",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-08T06:00:13.003188"
+    },
+    {
+      "british": "front garden",
+      "american": "front yard",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-08T06:00:13.003199"
+    },
+    {
+      "british": "hallway",
+      "american": "entryway",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-08T06:00:13.003200"
     }
   ],
-  "last_updated": "2026-12-08T03:15:26.944113"
+  "last_updated": "2026-12-08T06:00:13.003201"
 }
