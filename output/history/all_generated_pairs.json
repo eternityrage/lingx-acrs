@@ -10589,7 +10589,25 @@
       "american": "pantyhose",
       "category": "clothing and accessories",
       "generated_at": "2026-12-08T18:06:16.782457"
+    },
+    {
+      "british": "caravan",
+      "american": "camper",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-08T21:48:54.164374"
+    },
+    {
+      "british": "train fare",
+      "american": "ticket price",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-08T21:48:54.164386"
+    },
+    {
+      "british": "booking office",
+      "american": "ticket counter",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-08T21:48:54.164387"
     }
   ],
-  "last_updated": "2026-12-08T18:06:16.782459"
+  "last_updated": "2026-12-08T21:48:54.164389"
 }
