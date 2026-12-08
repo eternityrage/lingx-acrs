@@ -10553,7 +10553,25 @@
       "american": "entryway",
       "category": "buildings and architecture",
       "generated_at": "2026-12-08T06:00:13.003200"
+    },
+    {
+      "british": "washing-up liquid",
+      "american": "dish soap",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-08T12:31:41.278883"
+    },
+    {
+      "british": "wardrobe",
+      "american": "closet",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-08T12:31:41.278897"
+    },
+    {
+      "british": "mains lead",
+      "american": "power cord",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-08T12:31:41.278898"
     }
   ],
-  "last_updated": "2026-12-08T06:00:13.003201"
+  "last_updated": "2026-12-08T12:31:41.278900"
 }
