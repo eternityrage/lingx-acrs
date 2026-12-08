@@ -10517,7 +10517,25 @@
       "american": "napkins",
       "category": "workplace and business",
       "generated_at": "2026-12-07T23:40:18.799678"
+    },
+    {
+      "british": "loo roll",
+      "american": "toilet paper",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-08T03:15:26.944100"
+    },
+    {
+      "british": "taps",
+      "american": "faucets",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-08T03:15:26.944110"
+    },
+    {
+      "british": "toilet seat",
+      "american": "toilet lid",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-08T03:15:26.944112"
     }
   ],
-  "last_updated": "2026-12-07T23:40:18.799680"
+  "last_updated": "2026-12-08T03:15:26.944113"
 }
