@@ -10661,7 +10661,25 @@
       "american": "robe",
       "category": "leisure and hobbies",
       "generated_at": "2026-12-09T13:49:28.235364"
+    },
+    {
+      "british": "tram stop",
+      "american": "transit stop",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-09T20:22:16.714707"
+    },
+    {
+      "british": "pound note",
+      "american": "one-dollar bill",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-09T20:22:16.714719"
+    },
+    {
+      "british": "post",
+      "american": "mail",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-09T20:22:16.714721"
     }
   ],
-  "last_updated": "2026-12-09T13:49:28.235366"
+  "last_updated": "2026-12-09T20:22:16.714722"
 }
