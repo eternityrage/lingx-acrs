@@ -10607,7 +10607,25 @@
       "american": "ticket counter",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-08T21:48:54.164387"
+    },
+    {
+      "british": "petrol",
+      "american": "gasoline",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-09T00:25:46.177056"
+    },
+    {
+      "british": "roundabout",
+      "american": "traffic circle",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-09T00:25:46.177066"
+    },
+    {
+      "british": "junction",
+      "american": "intersection",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-09T00:25:46.177068"
     }
   ],
-  "last_updated": "2026-12-08T21:48:54.164389"
+  "last_updated": "2026-12-09T00:25:46.177070"
 }
