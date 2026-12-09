@@ -10643,7 +10643,25 @@
       "american": "loft beds",
       "category": "school and university",
       "generated_at": "2026-12-09T03:23:12.404695"
+    },
+    {
+      "british": "favourite",
+      "american": "favorite",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-09T13:49:28.235349"
+    },
+    {
+      "british": "biscuit tin",
+      "american": "cookie jar",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-09T13:49:28.235363"
+    },
+    {
+      "british": "dressing gown",
+      "american": "robe",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-09T13:49:28.235364"
     }
   ],
-  "last_updated": "2026-12-09T03:23:12.404697"
+  "last_updated": "2026-12-09T13:49:28.235366"
 }
