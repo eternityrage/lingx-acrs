@@ -10625,7 +10625,25 @@
       "american": "intersection",
       "category": "driving, roads and transport",
       "generated_at": "2026-12-09T00:25:46.177068"
+    },
+    {
+      "british": "payslip",
+      "american": "paystub",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-09T03:23:12.404683"
+    },
+    {
+      "british": "receipt",
+      "american": "sales receipt",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-09T03:23:12.404693"
+    },
+    {
+      "british": "bunk beds",
+      "american": "loft beds",
+      "category": "school and university",
+      "generated_at": "2026-12-09T03:23:12.404695"
     }
   ],
-  "last_updated": "2026-12-09T00:25:46.177070"
+  "last_updated": "2026-12-09T03:23:12.404697"
 }
