@@ -10733,7 +10733,25 @@
       "american": "molasses",
       "category": "food and sweets",
       "generated_at": "2026-12-10T07:24:38.791024"
+    },
+    {
+      "british": "surgery",
+      "american": "doctor's office",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-10T16:04:18.996318"
+    },
+    {
+      "british": "dispensary",
+      "american": "pharmacy counter",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-10T16:04:18.996326"
+    },
+    {
+      "british": "script",
+      "american": "prescription",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-10T16:04:18.996327"
     }
   ],
-  "last_updated": "2026-12-10T07:24:38.791026"
+  "last_updated": "2026-12-10T16:04:18.996330"
 }
