@@ -10751,7 +10751,25 @@
       "american": "prescription",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-10T16:04:18.996327"
+    },
+    {
+      "british": "grass court",
+      "american": "turf court",
+      "category": "sports and games",
+      "generated_at": "2026-12-10T22:15:51.208142"
+    },
+    {
+      "british": "railway sleepers",
+      "american": "railroad ties",
+      "category": "sports and games",
+      "generated_at": "2026-12-10T22:15:51.208151"
+    },
+    {
+      "british": "goalkeeper",
+      "american": "goal tender",
+      "category": "sports and games",
+      "generated_at": "2026-12-10T22:15:51.208153"
     }
   ],
-  "last_updated": "2026-12-10T16:04:18.996330"
+  "last_updated": "2026-12-10T22:15:51.208154"
 }
