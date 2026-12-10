@@ -10679,7 +10679,25 @@
       "american": "mail",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-09T20:22:16.714721"
+    },
+    {
+      "british": "screwdriver",
+      "american": "screw driver",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-10T00:39:22.375963"
+    },
+    {
+      "british": "spanner",
+      "american": "wrench",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-10T00:39:22.375975"
+    },
+    {
+      "british": "fuse box",
+      "american": "breaker panel",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-10T00:39:22.375976"
     }
   ],
-  "last_updated": "2026-12-09T20:22:16.714722"
+  "last_updated": "2026-12-10T00:39:22.375978"
 }
