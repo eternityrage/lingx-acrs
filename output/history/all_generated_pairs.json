@@ -10697,7 +10697,25 @@
       "american": "breaker panel",
       "category": "household tools and DIY",
       "generated_at": "2026-12-10T00:39:22.375976"
+    },
+    {
+      "british": "skipping rope",
+      "american": "jump rope",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-10T04:47:52.222057"
+    },
+    {
+      "british": "soft play",
+      "american": "indoor playground",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-10T04:47:52.222069"
+    },
+    {
+      "british": "windscreen wiper",
+      "american": "windshield wiper",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-10T04:47:52.222070"
     }
   ],
-  "last_updated": "2026-12-10T00:39:22.375978"
+  "last_updated": "2026-12-10T04:47:52.222072"
 }
