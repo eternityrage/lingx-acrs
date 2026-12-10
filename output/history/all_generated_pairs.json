@@ -10715,7 +10715,25 @@
       "american": "windshield wiper",
       "category": "leisure and hobbies",
       "generated_at": "2026-12-10T04:47:52.222070"
+    },
+    {
+      "british": "bacon rashers",
+      "american": "bacon slices",
+      "category": "food and sweets",
+      "generated_at": "2026-12-10T07:24:38.791012"
+    },
+    {
+      "british": "candyfloss",
+      "american": "cotton candy",
+      "category": "food and sweets",
+      "generated_at": "2026-12-10T07:24:38.791022"
+    },
+    {
+      "british": "treacle",
+      "american": "molasses",
+      "category": "food and sweets",
+      "generated_at": "2026-12-10T07:24:38.791024"
     }
   ],
-  "last_updated": "2026-12-10T04:47:52.222072"
+  "last_updated": "2026-12-10T07:24:38.791026"
 }
