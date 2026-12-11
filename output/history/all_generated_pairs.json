@@ -10823,7 +10823,25 @@
       "american": "cookie",
       "category": "entertainment and pop culture",
       "generated_at": "2026-12-11T08:58:39.176401"
+    },
+    {
+      "british": "baking tray",
+      "american": "baking sheet",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-11T17:15:28.221301"
+    },
+    {
+      "british": "tin opener",
+      "american": "can opener",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-11T17:15:28.221309"
+    },
+    {
+      "british": "oven gloves",
+      "american": "oven mitts",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-11T17:15:28.221310"
     }
   ],
-  "last_updated": "2026-12-11T08:58:39.176403"
+  "last_updated": "2026-12-11T17:15:28.221312"
 }
