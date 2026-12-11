@@ -10805,7 +10805,25 @@
       "american": "garden hose",
       "category": "household tools and DIY",
       "generated_at": "2026-12-11T06:52:07.556038"
+    },
+    {
+      "british": "cupboard",
+      "american": "closet",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-11T08:58:39.176388"
+    },
+    {
+      "british": "pavement",
+      "american": "sidewalk",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-11T08:58:39.176399"
+    },
+    {
+      "british": "biscuit",
+      "american": "cookie",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-11T08:58:39.176401"
     }
   ],
-  "last_updated": "2026-12-11T06:52:07.556040"
+  "last_updated": "2026-12-11T08:58:39.176403"
 }
