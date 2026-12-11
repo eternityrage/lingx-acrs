@@ -10841,7 +10841,25 @@
       "american": "oven mitts",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-11T17:15:28.221310"
+    },
+    {
+      "british": "lawnmower",
+      "american": "mower",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-11T23:07:56.649111"
+    },
+    {
+      "british": "hedge trimmer",
+      "american": "hedge clipper",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-11T23:07:56.649123"
+    },
+    {
+      "british": "garden shed",
+      "american": "tool shed",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-11T23:07:56.649124"
     }
   ],
-  "last_updated": "2026-12-11T17:15:28.221312"
+  "last_updated": "2026-12-11T23:07:56.649125"
 }
