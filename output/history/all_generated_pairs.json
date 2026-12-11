@@ -10787,7 +10787,25 @@
       "american": "workshop",
       "category": "school and university",
       "generated_at": "2026-12-11T03:05:08.448853"
+    },
+    {
+      "british": "spare part",
+      "american": "replacement part",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-11T06:52:07.556027"
+    },
+    {
+      "british": "emery cloth",
+      "american": "sandpaper",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-11T06:52:07.556037"
+    },
+    {
+      "british": "hosepipe",
+      "american": "garden hose",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-11T06:52:07.556038"
     }
   ],
-  "last_updated": "2026-12-11T03:05:08.448855"
+  "last_updated": "2026-12-11T06:52:07.556040"
 }
