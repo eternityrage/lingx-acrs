@@ -10769,7 +10769,25 @@
       "american": "goal tender",
       "category": "sports and games",
       "generated_at": "2026-12-10T22:15:51.208153"
+    },
+    {
+      "british": "fountain pen",
+      "american": "ballpoint pen",
+      "category": "school and university",
+      "generated_at": "2026-12-11T03:05:08.448839"
+    },
+    {
+      "british": "tutor",
+      "american": "teaching assistant",
+      "category": "school and university",
+      "generated_at": "2026-12-11T03:05:08.448851"
+    },
+    {
+      "british": "seminar",
+      "american": "workshop",
+      "category": "school and university",
+      "generated_at": "2026-12-11T03:05:08.448853"
     }
   ],
-  "last_updated": "2026-12-10T22:15:51.208154"
+  "last_updated": "2026-12-11T03:05:08.448855"
 }
