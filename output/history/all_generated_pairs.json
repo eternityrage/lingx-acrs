@@ -10913,7 +10913,25 @@
       "american": "potato chips",
       "category": "food and sweets",
       "generated_at": "2026-12-12T09:14:26.090981"
+    },
+    {
+      "british": "carriage",
+      "american": "car",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-12T16:10:20.115190"
+    },
+    {
+      "british": "platform",
+      "american": "trackside",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-12T16:10:20.115198"
+    },
+    {
+      "british": "holiday home",
+      "american": "vacation rental",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-12T16:10:20.115199"
     }
   ],
-  "last_updated": "2026-12-12T09:14:26.090983"
+  "last_updated": "2026-12-12T16:10:20.115201"
 }
