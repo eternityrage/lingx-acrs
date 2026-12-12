@@ -10877,7 +10877,25 @@
       "american": "shopping cart",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-12T03:05:19.007389"
+    },
+    {
+      "british": "tender",
+      "american": "bid",
+      "category": "workplace and business",
+      "generated_at": "2026-12-12T06:49:56.553785"
+    },
+    {
+      "british": "canteen",
+      "american": "cafeteria",
+      "category": "workplace and business",
+      "generated_at": "2026-12-12T06:49:56.553794"
+    },
+    {
+      "british": "staffing",
+      "american": "manpower",
+      "category": "workplace and business",
+      "generated_at": "2026-12-12T06:49:56.553795"
     }
   ],
-  "last_updated": "2026-12-12T03:05:19.007390"
+  "last_updated": "2026-12-12T06:49:56.553797"
 }
