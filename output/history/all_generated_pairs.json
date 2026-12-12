@@ -10859,7 +10859,25 @@
       "american": "tool shed",
       "category": "gardening and outdoors",
       "generated_at": "2026-12-11T23:07:56.649124"
+    },
+    {
+      "british": "cashpoint",
+      "american": "ATM",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-12T03:05:19.007376"
+    },
+    {
+      "british": "cheque",
+      "american": "check",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-12T03:05:19.007387"
+    },
+    {
+      "british": "shopping trolley",
+      "american": "shopping cart",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-12T03:05:19.007389"
     }
   ],
-  "last_updated": "2026-12-11T23:07:56.649125"
+  "last_updated": "2026-12-12T03:05:19.007390"
 }
