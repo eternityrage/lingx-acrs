@@ -10895,7 +10895,25 @@
       "american": "manpower",
       "category": "workplace and business",
       "generated_at": "2026-12-12T06:49:56.553795"
+    },
+    {
+      "british": "pudding",
+      "american": "dessert",
+      "category": "food and sweets",
+      "generated_at": "2026-12-12T09:14:26.090969"
+    },
+    {
+      "british": "bake beans",
+      "american": "baked beans",
+      "category": "food and sweets",
+      "generated_at": "2026-12-12T09:14:26.090980"
+    },
+    {
+      "british": "crisps",
+      "american": "potato chips",
+      "category": "food and sweets",
+      "generated_at": "2026-12-12T09:14:26.090981"
     }
   ],
-  "last_updated": "2026-12-12T06:49:56.553797"
+  "last_updated": "2026-12-12T09:14:26.090983"
 }
