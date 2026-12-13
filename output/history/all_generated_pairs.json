@@ -10949,7 +10949,25 @@
       "american": "compost container",
       "category": "gardening and outdoors",
       "generated_at": "2026-12-12T21:53:27.260022"
+    },
+    {
+      "british": "sweets",
+      "american": "candy",
+      "category": "food and sweets",
+      "generated_at": "2026-12-13T01:51:52.882224"
+    },
+    {
+      "british": "barm",
+      "american": "roll",
+      "category": "food and sweets",
+      "generated_at": "2026-12-13T01:51:52.882235"
+    },
+    {
+      "british": "jam",
+      "american": "jelly",
+      "category": "food and sweets",
+      "generated_at": "2026-12-13T01:51:52.882236"
     }
   ],
-  "last_updated": "2026-12-12T21:53:27.260023"
+  "last_updated": "2026-12-13T01:51:52.882238"
 }
