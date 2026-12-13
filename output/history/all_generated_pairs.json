@@ -10985,7 +10985,25 @@
       "american": "stove",
       "category": "everyday household objects",
       "generated_at": "2026-12-13T05:25:48.788906"
+    },
+    {
+      "british": "jumpers",
+      "american": "sweaters",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-13T07:23:02.221079"
+    },
+    {
+      "british": "trainers",
+      "american": "sneakers",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-13T07:23:02.221092"
+    },
+    {
+      "british": "jumper dress",
+      "american": "sweater dress",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-13T07:23:02.221093"
     }
   ],
-  "last_updated": "2026-12-13T05:25:48.788908"
+  "last_updated": "2026-12-13T07:23:02.221095"
 }
