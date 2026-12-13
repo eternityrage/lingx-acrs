@@ -11021,7 +11021,25 @@
       "american": "fireplace surround",
       "category": "buildings and architecture",
       "generated_at": "2026-12-13T15:08:28.258737"
+    },
+    {
+      "british": "chemist",
+      "american": "pharmacy",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-13T21:10:49.253822"
+    },
+    {
+      "british": "anaesthetic",
+      "american": "anesthetic",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-13T21:10:49.253832"
+    },
+    {
+      "british": "prescription",
+      "american": "Rx",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-13T21:10:49.253833"
     }
   ],
-  "last_updated": "2026-12-13T15:08:28.258739"
+  "last_updated": "2026-12-13T21:10:49.253835"
 }
