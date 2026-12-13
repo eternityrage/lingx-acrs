@@ -11003,7 +11003,25 @@
       "american": "sweater dress",
       "category": "clothing and accessories",
       "generated_at": "2026-12-13T07:23:02.221093"
+    },
+    {
+      "british": "skirting board",
+      "american": "baseboard",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-13T15:08:28.258724"
+    },
+    {
+      "british": "tenancy",
+      "american": "lease",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-13T15:08:28.258735"
+    },
+    {
+      "british": "chimney breast",
+      "american": "fireplace surround",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-13T15:08:28.258737"
     }
   ],
-  "last_updated": "2026-12-13T07:23:02.221095"
+  "last_updated": "2026-12-13T15:08:28.258739"
 }
