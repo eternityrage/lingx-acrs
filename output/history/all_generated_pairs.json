@@ -10967,7 +10967,25 @@
       "american": "jelly",
       "category": "food and sweets",
       "generated_at": "2026-12-13T01:51:52.882236"
+    },
+    {
+      "british": "kitchen roll",
+      "american": "paper towels",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-13T05:25:48.788896"
+    },
+    {
+      "british": "dustbin",
+      "american": "trash can",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-13T05:25:48.788905"
+    },
+    {
+      "british": "cooker",
+      "american": "stove",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-13T05:25:48.788906"
     }
   ],
-  "last_updated": "2026-12-13T01:51:52.882238"
+  "last_updated": "2026-12-13T05:25:48.788908"
 }
