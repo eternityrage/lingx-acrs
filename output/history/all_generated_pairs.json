@@ -11039,7 +11039,25 @@
       "american": "Rx",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-13T21:10:49.253833"
+    },
+    {
+      "british": "adhesive tape",
+      "american": "duct tape",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-14T01:38:11.268776"
+    },
+    {
+      "british": "plaster",
+      "american": "drywall compound",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-14T01:38:11.268788"
+    },
+    {
+      "british": "hand saw",
+      "american": "saw",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-14T01:38:11.268789"
     }
   ],
-  "last_updated": "2026-12-13T21:10:49.253835"
+  "last_updated": "2026-12-14T01:38:11.268791"
 }
