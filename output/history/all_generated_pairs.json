@@ -11093,7 +11093,25 @@
       "american": "flashlight",
       "category": "clothing and accessories",
       "generated_at": "2026-12-14T07:26:48.144781"
+    },
+    {
+      "british": "petrol",
+      "american": "gasoline",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-14T16:28:54.884693"
+    },
+    {
+      "british": "dual carriageway",
+      "american": "divided highway",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-14T16:28:54.884702"
+    },
+    {
+      "british": "windscreen",
+      "american": "windshield",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-14T16:28:54.884703"
     }
   ],
-  "last_updated": "2026-12-14T07:26:48.144783"
+  "last_updated": "2026-12-14T16:28:54.884704"
 }
