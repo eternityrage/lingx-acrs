@@ -11075,7 +11075,25 @@
       "american": "blackberries",
       "category": "gardening and outdoors",
       "generated_at": "2026-12-14T04:42:40.536334"
+    },
+    {
+      "british": "trousers",
+      "american": "pants",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-14T07:26:48.144768"
+    },
+    {
+      "british": "jumper",
+      "american": "sweater",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-14T07:26:48.144780"
+    },
+    {
+      "british": "torch",
+      "american": "flashlight",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-14T07:26:48.144781"
     }
   ],
-  "last_updated": "2026-12-14T04:42:40.536336"
+  "last_updated": "2026-12-14T07:26:48.144783"
 }
