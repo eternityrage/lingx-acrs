@@ -11057,7 +11057,25 @@
       "american": "saw",
       "category": "household tools and DIY",
       "generated_at": "2026-12-14T01:38:11.268789"
+    },
+    {
+      "british": "garden hose",
+      "american": "garden tap",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-14T04:42:40.536322"
+    },
+    {
+      "british": "broad beans",
+      "american": "fava beans",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-14T04:42:40.536333"
+    },
+    {
+      "british": "blackcurrants",
+      "american": "blackberries",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-14T04:42:40.536334"
     }
   ],
-  "last_updated": "2026-12-14T01:38:11.268791"
+  "last_updated": "2026-12-14T04:42:40.536336"
 }
