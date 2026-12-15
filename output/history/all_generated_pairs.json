@@ -11111,7 +11111,25 @@
       "american": "windshield",
       "category": "driving, roads and transport",
       "generated_at": "2026-12-14T16:28:54.884703"
+    },
+    {
+      "british": "biro",
+      "american": "ballpoint pen",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-15T01:10:02.044270"
+    },
+    {
+      "british": "raincoat",
+      "american": "rain jacket",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-15T01:10:02.044284"
+    },
+    {
+      "british": "charity shop",
+      "american": "thrift store",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-15T01:10:02.044285"
     }
   ],
-  "last_updated": "2026-12-14T16:28:54.884704"
+  "last_updated": "2026-12-15T01:10:02.044287"
 }
