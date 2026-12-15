@@ -11147,7 +11147,25 @@
       "american": "gluestick",
       "category": "stationery and desk items",
       "generated_at": "2026-12-15T07:25:07.629697"
+    },
+    {
+      "british": "bicarbonate",
+      "american": "baking soda",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-15T11:02:53.442880"
+    },
+    {
+      "british": "food mixer",
+      "american": "hand mixer",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-15T11:02:53.442892"
+    },
+    {
+      "british": "cooker hood",
+      "american": "range hood",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-15T11:02:53.442894"
     }
   ],
-  "last_updated": "2026-12-15T07:25:07.629699"
+  "last_updated": "2026-12-15T11:02:53.442896"
 }
