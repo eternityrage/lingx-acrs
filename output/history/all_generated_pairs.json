@@ -11165,7 +11165,25 @@
       "american": "range hood",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-15T11:02:53.442894"
+    },
+    {
+      "british": "carry on",
+      "american": "stand-up",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-15T13:45:26.079271"
+    },
+    {
+      "british": "box office",
+      "american": "ticket sales",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-15T13:45:26.079282"
+    },
+    {
+      "british": "chip shop",
+      "american": "fish fry",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-15T13:45:26.079283"
     }
   ],
-  "last_updated": "2026-12-15T11:02:53.442896"
+  "last_updated": "2026-12-15T13:45:26.079284"
 }
