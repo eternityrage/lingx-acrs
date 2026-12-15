@@ -11129,7 +11129,25 @@
       "american": "thrift store",
       "category": "clothing and accessories",
       "generated_at": "2026-12-15T01:10:02.044285"
+    },
+    {
+      "british": "letter rack",
+      "american": "mail sorter",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-15T07:25:07.629686"
+    },
+    {
+      "british": "filing cabinet",
+      "american": "file cabinet",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-15T07:25:07.629696"
+    },
+    {
+      "british": "glue stick",
+      "american": "gluestick",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-15T07:25:07.629697"
     }
   ],
-  "last_updated": "2026-12-15T01:10:02.044287"
+  "last_updated": "2026-12-15T07:25:07.629699"
 }
