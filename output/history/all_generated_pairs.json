@@ -11183,7 +11183,25 @@
       "american": "fish fry",
       "category": "entertainment and pop culture",
       "generated_at": "2026-12-15T13:45:26.079283"
+    },
+    {
+      "british": "toilet roll",
+      "american": "bathroom tissue",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-15T20:56:34.886449"
+    },
+    {
+      "british": "taps",
+      "american": "faucets",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-15T20:56:34.886461"
+    },
+    {
+      "british": "soap",
+      "american": "hand soap",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-15T20:56:34.886462"
     }
   ],
-  "last_updated": "2026-12-15T13:45:26.079284"
+  "last_updated": "2026-12-15T20:56:34.886464"
 }
