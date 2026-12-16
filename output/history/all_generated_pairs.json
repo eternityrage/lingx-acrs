@@ -11345,7 +11345,25 @@
       "american": "vacation rental",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-16T21:58:51.698480"
+    },
+    {
+      "british": "bonnet",
+      "american": "hood",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T23:50:17.153176"
+    },
+    {
+      "british": "caravan site",
+      "american": "campground",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T23:50:17.153186"
+    },
+    {
+      "british": "railway station",
+      "american": "train station",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T23:50:17.153187"
     }
   ],
-  "last_updated": "2026-12-16T21:58:51.698481"
+  "last_updated": "2026-12-16T23:50:17.153189"
 }
