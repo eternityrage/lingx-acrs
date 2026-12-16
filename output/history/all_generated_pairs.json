@@ -11219,7 +11219,25 @@
       "american": "fruit pie",
       "category": "food and sweets",
       "generated_at": "2026-12-16T02:07:34.188842"
+    },
+    {
+      "british": "pensioner",
+      "american": "retiree",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-16T04:40:58.074594"
+    },
+    {
+      "british": "scrapbook",
+      "american": "photo album",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-16T04:40:58.074607"
+    },
+    {
+      "british": "tinned",
+      "american": "canned",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-16T04:40:58.074609"
     }
   ],
-  "last_updated": "2026-12-16T02:07:34.188844"
+  "last_updated": "2026-12-16T04:40:58.074611"
 }
