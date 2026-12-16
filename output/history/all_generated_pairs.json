@@ -11327,7 +11327,25 @@
       "american": "tooth paste",
       "category": "bathroom and toiletries",
       "generated_at": "2026-12-16T19:49:24.723585"
+    },
+    {
+      "british": "railway",
+      "american": "railroad",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T21:58:51.698467"
+    },
+    {
+      "british": "platform",
+      "american": "train platform",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T21:58:51.698479"
+    },
+    {
+      "british": "holiday cottage",
+      "american": "vacation rental",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T21:58:51.698480"
     }
   ],
-  "last_updated": "2026-12-16T19:49:24.723587"
+  "last_updated": "2026-12-16T21:58:51.698481"
 }
