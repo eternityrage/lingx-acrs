@@ -11291,7 +11291,25 @@
       "american": "robe",
       "category": "clothing and accessories",
       "generated_at": "2026-12-16T12:56:52.883225"
+    },
+    {
+      "british": "carriage",
+      "american": "railcar",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T16:56:27.956104"
+    },
+    {
+      "british": "holiday let",
+      "american": "rental",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T16:56:27.956115"
+    },
+    {
+      "british": "return ticket",
+      "american": "round-trip ticket",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T16:56:27.956116"
     }
   ],
-  "last_updated": "2026-12-16T12:56:52.883227"
+  "last_updated": "2026-12-16T16:56:27.956118"
 }
