@@ -11309,7 +11309,25 @@
       "american": "round-trip ticket",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-16T16:56:27.956116"
+    },
+    {
+      "british": "bathmat",
+      "american": "bath mat",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-16T19:49:24.723574"
+    },
+    {
+      "british": "shower curtain",
+      "american": "shower liner",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-16T19:49:24.723584"
+    },
+    {
+      "british": "toothpaste",
+      "american": "tooth paste",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-16T19:49:24.723585"
     }
   ],
-  "last_updated": "2026-12-16T16:56:27.956118"
+  "last_updated": "2026-12-16T19:49:24.723587"
 }
