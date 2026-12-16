@@ -11255,7 +11255,25 @@
       "american": "trip",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-16T06:50:51.700854"
+    },
+    {
+      "british": "kerb",
+      "american": "curb",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-16T08:24:37.445438"
+    },
+    {
+      "british": "subway",
+      "american": "metro",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-16T08:24:37.445448"
+    },
+    {
+      "british": "roundabout",
+      "american": "traffic circle",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-16T08:24:37.445450"
     }
   ],
-  "last_updated": "2026-12-16T06:50:51.700855"
+  "last_updated": "2026-12-16T08:24:37.445451"
 }
