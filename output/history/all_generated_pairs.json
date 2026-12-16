@@ -11273,7 +11273,25 @@
       "american": "traffic circle",
       "category": "street navigation and city life",
       "generated_at": "2026-12-16T08:24:37.445450"
+    },
+    {
+      "british": "rucksack",
+      "american": "backpack",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-16T12:56:52.883214"
+    },
+    {
+      "british": "brolly",
+      "american": "umbrella",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-16T12:56:52.883224"
+    },
+    {
+      "british": "dressing gown",
+      "american": "robe",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-16T12:56:52.883225"
     }
   ],
-  "last_updated": "2026-12-16T08:24:37.445451"
+  "last_updated": "2026-12-16T12:56:52.883227"
 }
