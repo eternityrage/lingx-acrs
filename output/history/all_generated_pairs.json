@@ -11237,7 +11237,25 @@
       "american": "canned",
       "category": "leisure and hobbies",
       "generated_at": "2026-12-16T04:40:58.074609"
+    },
+    {
+      "british": "car park",
+      "american": "parking lot",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T06:50:51.700845"
+    },
+    {
+      "british": "timetable",
+      "american": "schedule",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T06:50:51.700853"
+    },
+    {
+      "british": "journey",
+      "american": "trip",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-16T06:50:51.700854"
     }
   ],
-  "last_updated": "2026-12-16T04:40:58.074611"
+  "last_updated": "2026-12-16T06:50:51.700855"
 }
