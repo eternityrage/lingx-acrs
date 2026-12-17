@@ -11435,7 +11435,25 @@
       "american": "cookie jar",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-17T18:45:26.944846"
+    },
+    {
+      "british": "dual carriageway",
+      "american": "freeway",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-17T21:52:30.816480"
+    },
+    {
+      "british": "sleeper",
+      "american": "tie",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-17T21:52:30.816489"
+    },
+    {
+      "british": "zebra crossing",
+      "american": "crosswalk",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-17T21:52:30.816491"
     }
   ],
-  "last_updated": "2026-12-17T18:45:26.944847"
+  "last_updated": "2026-12-17T21:52:30.816492"
 }
