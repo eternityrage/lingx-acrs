@@ -11417,7 +11417,25 @@
       "american": "classroom",
       "category": "school and university",
       "generated_at": "2026-12-17T16:19:24.469536"
+    },
+    {
+      "british": "baking tray",
+      "american": "sheet pan",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-17T18:45:26.944835"
+    },
+    {
+      "british": "toaster",
+      "american": "bread toaster",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-17T18:45:26.944844"
+    },
+    {
+      "british": "biscuit tin",
+      "american": "cookie jar",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-17T18:45:26.944846"
     }
   ],
-  "last_updated": "2026-12-17T16:19:24.469538"
+  "last_updated": "2026-12-17T18:45:26.944847"
 }
