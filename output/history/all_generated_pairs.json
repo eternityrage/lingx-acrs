@@ -11363,7 +11363,25 @@
       "american": "train station",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-16T23:50:17.153187"
+    },
+    {
+      "british": "petrol station",
+      "american": "gas station",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-17T07:51:58.885720"
+    },
+    {
+      "british": "traffic light",
+      "american": "traffic signal",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-17T07:51:58.885731"
+    },
+    {
+      "british": "lorry",
+      "american": "truck",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-17T07:51:58.885732"
     }
   ],
-  "last_updated": "2026-12-16T23:50:17.153189"
+  "last_updated": "2026-12-17T07:51:58.885734"
 }
