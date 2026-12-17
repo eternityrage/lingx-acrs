@@ -11381,7 +11381,25 @@
       "american": "truck",
       "category": "driving, roads and transport",
       "generated_at": "2026-12-17T07:51:58.885732"
+    },
+    {
+      "british": "binge-watch",
+      "american": "binge watch",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-17T12:43:19.470228"
+    },
+    {
+      "british": "chips",
+      "american": "French fries",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-17T12:43:19.470238"
+    },
+    {
+      "british": "film",
+      "american": "movie",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-17T12:43:19.470239"
     }
   ],
-  "last_updated": "2026-12-17T07:51:58.885734"
+  "last_updated": "2026-12-17T12:43:19.470241"
 }
