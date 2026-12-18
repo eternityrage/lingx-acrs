@@ -11525,7 +11525,25 @@
       "american": "shopping cart",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-18T18:30:10.147034"
+    },
+    {
+      "british": "bathing quarters",
+      "american": "bathroom",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-18T21:40:55.449983"
+    },
+    {
+      "british": "lorry park",
+      "american": "truck stop",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-18T21:40:55.449990"
+    },
+    {
+      "british": "cloakroom",
+      "american": "coat room",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-18T21:40:55.449991"
     }
   ],
-  "last_updated": "2026-12-18T18:30:10.147036"
+  "last_updated": "2026-12-18T21:40:55.449992"
 }
