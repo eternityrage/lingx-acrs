@@ -11453,7 +11453,25 @@
       "american": "crosswalk",
       "category": "driving, roads and transport",
       "generated_at": "2026-12-17T21:52:30.816491"
+    },
+    {
+      "british": "pavement",
+      "american": "sidewalk",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-18T07:26:32.493910"
+    },
+    {
+      "british": "sweetcorn",
+      "american": "corn",
+      "category": "food and sweets",
+      "generated_at": "2026-12-18T07:26:32.493922"
+    },
+    {
+      "british": "mince pie",
+      "american": "meat pie",
+      "category": "food and sweets",
+      "generated_at": "2026-12-18T07:26:32.493923"
     }
   ],
-  "last_updated": "2026-12-17T21:52:30.816492"
+  "last_updated": "2026-12-18T07:26:32.493925"
 }
