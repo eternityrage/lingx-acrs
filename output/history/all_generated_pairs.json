@@ -11471,7 +11471,25 @@
       "american": "meat pie",
       "category": "food and sweets",
       "generated_at": "2026-12-18T07:26:32.493923"
+    },
+    {
+      "british": "drawing pins",
+      "american": "thumbtacks",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-18T12:21:31.415051"
+    },
+    {
+      "british": "rubber",
+      "american": "eraser",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-18T12:21:31.415063"
+    },
+    {
+      "british": "sticky tape",
+      "american": "tape",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-18T12:21:31.415065"
     }
   ],
-  "last_updated": "2026-12-18T07:26:32.493925"
+  "last_updated": "2026-12-18T12:21:31.415067"
 }
