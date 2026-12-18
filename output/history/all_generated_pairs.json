@@ -11489,7 +11489,25 @@
       "american": "tape",
       "category": "stationery and desk items",
       "generated_at": "2026-12-18T12:21:31.415065"
+    },
+    {
+      "british": "plasters",
+      "american": "bandages",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-18T16:06:11.065979"
+    },
+    {
+      "british": "nappy",
+      "american": "diaper",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-18T16:06:11.065989"
+    },
+    {
+      "british": "gastroenteritis",
+      "american": "stomach flu",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-18T16:06:11.065990"
     }
   ],
-  "last_updated": "2026-12-18T12:21:31.415067"
+  "last_updated": "2026-12-18T16:06:11.065992"
 }
