@@ -11507,7 +11507,25 @@
       "american": "stomach flu",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-18T16:06:11.065990"
+    },
+    {
+      "british": "banknote",
+      "american": "bill",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-18T18:30:10.147022"
+    },
+    {
+      "british": "cheque",
+      "american": "check",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-18T18:30:10.147032"
+    },
+    {
+      "british": "shopping trolley",
+      "american": "shopping cart",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-18T18:30:10.147034"
     }
   ],
-  "last_updated": "2026-12-18T16:06:11.065992"
+  "last_updated": "2026-12-18T18:30:10.147036"
 }
