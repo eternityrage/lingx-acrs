@@ -11561,7 +11561,25 @@
       "american": "vacation rental",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-19T07:07:35.295985"
+    },
+    {
+      "british": "boot",
+      "american": "trunk",
+      "category": "driving, roads and transport",
+      "generated_at": "2026-12-19T11:45:22.739410"
+    },
+    {
+      "british": "furlough",
+      "american": "layoff",
+      "category": "workplace and business",
+      "generated_at": "2026-12-19T11:45:22.739420"
+    },
+    {
+      "british": "audit trail",
+      "american": "audit log",
+      "category": "workplace and business",
+      "generated_at": "2026-12-19T11:45:22.739422"
     }
   ],
-  "last_updated": "2026-12-19T07:07:35.295986"
+  "last_updated": "2026-12-19T11:45:22.739423"
 }
