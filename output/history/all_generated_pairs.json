@@ -11597,7 +11597,25 @@
       "american": "public phone",
       "category": "street navigation and city life",
       "generated_at": "2026-12-19T15:24:18.379197"
+    },
+    {
+      "british": "cheque book",
+      "american": "checkbook",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-19T17:58:40.645552"
+    },
+    {
+      "british": "pay packet",
+      "american": "paycheck",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-19T17:58:40.645565"
+    },
+    {
+      "british": "storey",
+      "american": "floor",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-19T17:58:40.645567"
     }
   ],
-  "last_updated": "2026-12-19T15:24:18.379199"
+  "last_updated": "2026-12-19T17:58:40.645568"
 }
