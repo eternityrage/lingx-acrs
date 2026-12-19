@@ -11543,7 +11543,25 @@
       "american": "coat room",
       "category": "buildings and architecture",
       "generated_at": "2026-12-18T21:40:55.449991"
+    },
+    {
+      "british": "carriage",
+      "american": "car",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-19T07:07:35.295971"
+    },
+    {
+      "british": "railway",
+      "american": "train tracks",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-19T07:07:35.295984"
+    },
+    {
+      "british": "holiday home",
+      "american": "vacation rental",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-19T07:07:35.295985"
     }
   ],
-  "last_updated": "2026-12-18T21:40:55.449992"
+  "last_updated": "2026-12-19T07:07:35.295986"
 }
