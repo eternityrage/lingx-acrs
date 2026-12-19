@@ -11615,7 +11615,25 @@
       "american": "floor",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-19T17:58:40.645567"
+    },
+    {
+      "british": "fizzy drink",
+      "american": "soda",
+      "category": "food and sweets",
+      "generated_at": "2026-12-19T20:58:03.517258"
+    },
+    {
+      "british": "bought-in",
+      "american": "store-bought",
+      "category": "food and sweets",
+      "generated_at": "2026-12-19T20:58:03.517270"
+    },
+    {
+      "british": "candyfloss",
+      "american": "cotton candy",
+      "category": "food and sweets",
+      "generated_at": "2026-12-19T20:58:03.517272"
     }
   ],
-  "last_updated": "2026-12-19T17:58:40.645568"
+  "last_updated": "2026-12-19T20:58:03.517274"
 }
