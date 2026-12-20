@@ -11705,7 +11705,25 @@
       "american": "tablespoon",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-20T18:02:14.067273"
+    },
+    {
+      "british": "writing pad",
+      "american": "notepad",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-20T21:12:29.807041"
+    },
+    {
+      "british": "pencil case",
+      "american": "pencil pouch",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-20T21:12:29.807053"
+    },
+    {
+      "british": "stationery",
+      "american": "supplies",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-20T21:12:29.807055"
     }
   ],
-  "last_updated": "2026-12-20T18:02:14.067274"
+  "last_updated": "2026-12-20T21:12:29.807057"
 }
