@@ -11669,7 +11669,25 @@
       "american": "automatic payment",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-20T11:53:02.902035"
+    },
+    {
+      "british": "wardrobe",
+      "american": "closet",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-20T15:35:34.542342"
+    },
+    {
+      "british": "shop window",
+      "american": "storefront window",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-20T15:35:34.542353"
+    },
+    {
+      "british": "ring binder",
+      "american": "3-ring binder",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-20T15:35:34.542354"
     }
   ],
-  "last_updated": "2026-12-20T11:53:02.902036"
+  "last_updated": "2026-12-20T15:35:34.542356"
 }
