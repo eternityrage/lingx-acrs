@@ -11633,7 +11633,25 @@
       "american": "cotton candy",
       "category": "food and sweets",
       "generated_at": "2026-12-19T20:58:03.517272"
+    },
+    {
+      "british": "shopping centre",
+      "american": "shopping mall",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-20T07:15:24.074966"
+    },
+    {
+      "british": "traffic island",
+      "american": "traffic median",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-20T07:15:24.074976"
+    },
+    {
+      "british": "postcode",
+      "american": "ZIP code",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-20T07:15:24.074977"
     }
   ],
-  "last_updated": "2026-12-19T20:58:03.517274"
+  "last_updated": "2026-12-20T07:15:24.074978"
 }
