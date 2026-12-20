@@ -11651,7 +11651,25 @@
       "american": "ZIP code",
       "category": "street navigation and city life",
       "generated_at": "2026-12-20T07:15:24.074977"
+    },
+    {
+      "british": "charity shop",
+      "american": "thrift store",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-20T11:53:02.902023"
+    },
+    {
+      "british": "cashpoint",
+      "american": "ATM",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-20T11:53:02.902033"
+    },
+    {
+      "british": "standing order",
+      "american": "automatic payment",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-20T11:53:02.902035"
     }
   ],
-  "last_updated": "2026-12-20T07:15:24.074978"
+  "last_updated": "2026-12-20T11:53:02.902036"
 }
