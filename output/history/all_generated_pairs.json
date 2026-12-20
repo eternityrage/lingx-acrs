@@ -11687,7 +11687,25 @@
       "american": "3-ring binder",
       "category": "stationery and desk items",
       "generated_at": "2026-12-20T15:35:34.542354"
+    },
+    {
+      "british": "hob",
+      "american": "stovetop",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-20T18:02:14.067261"
+    },
+    {
+      "british": "baking tin",
+      "american": "bakeware",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-20T18:02:14.067272"
+    },
+    {
+      "british": "dessert spoon",
+      "american": "tablespoon",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-20T18:02:14.067273"
     }
   ],
-  "last_updated": "2026-12-20T15:35:34.542356"
+  "last_updated": "2026-12-20T18:02:14.067274"
 }
