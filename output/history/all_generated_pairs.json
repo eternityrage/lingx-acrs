@@ -11723,7 +11723,25 @@
       "american": "supplies",
       "category": "stationery and desk items",
       "generated_at": "2026-12-20T21:12:29.807055"
+    },
+    {
+      "british": "queue",
+      "american": "line",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-21T08:00:31.048413"
+    },
+    {
+      "british": "chips",
+      "american": "fries",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-21T08:00:31.048425"
+    },
+    {
+      "british": "singer-songwriter",
+      "american": "songwriter",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-21T08:00:31.048426"
     }
   ],
-  "last_updated": "2026-12-20T21:12:29.807057"
+  "last_updated": "2026-12-21T08:00:31.048428"
 }
