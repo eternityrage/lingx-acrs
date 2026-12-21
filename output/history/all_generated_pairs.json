@@ -11741,7 +11741,25 @@
       "american": "songwriter",
       "category": "entertainment and pop culture",
       "generated_at": "2026-12-21T08:00:31.048426"
+    },
+    {
+      "british": "kitchen bin",
+      "american": "trash can",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-21T14:45:06.576504"
+    },
+    {
+      "british": "dustbin",
+      "american": "garbage can",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-21T14:45:06.576517"
+    },
+    {
+      "british": "bath towel",
+      "american": "bath sheet",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-21T14:45:06.576519"
     }
   ],
-  "last_updated": "2026-12-21T08:00:31.048428"
+  "last_updated": "2026-12-21T14:45:06.576521"
 }
