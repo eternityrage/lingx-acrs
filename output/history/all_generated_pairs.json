@@ -11759,7 +11759,25 @@
       "american": "bath sheet",
       "category": "everyday household objects",
       "generated_at": "2026-12-21T14:45:06.576519"
+    },
+    {
+      "british": "paracetamol",
+      "american": "acetaminophen",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-21T19:42:09.755658"
+    },
+    {
+      "british": "antiseptic",
+      "american": "antiseptic solution",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-21T19:42:09.755668"
+    },
+    {
+      "british": "chemist",
+      "american": "pharmacy",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-21T19:42:09.755670"
     }
   ],
-  "last_updated": "2026-12-21T14:45:06.576521"
+  "last_updated": "2026-12-21T19:42:09.755672"
 }
