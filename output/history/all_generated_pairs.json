@@ -11777,7 +11777,25 @@
       "american": "pharmacy",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-21T19:42:09.755670"
+    },
+    {
+      "british": "exercise book",
+      "american": "notebook",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-21T21:53:49.570130"
+    },
+    {
+      "british": "fountain pen",
+      "american": "pen",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-21T21:53:49.570141"
+    },
+    {
+      "british": "marker",
+      "american": "felt-tip",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-21T21:53:49.570143"
     }
   ],
-  "last_updated": "2026-12-21T19:42:09.755672"
+  "last_updated": "2026-12-21T21:53:49.570145"
 }
