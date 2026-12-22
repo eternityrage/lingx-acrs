@@ -11885,7 +11885,25 @@
       "american": "guardhouse",
       "category": "buildings and architecture",
       "generated_at": "2026-12-22T20:20:54.078537"
+    },
+    {
+      "british": "torch",
+      "american": "flashlight",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-22T22:49:36.348835"
+    },
+    {
+      "british": "fancy dress",
+      "american": "costume party",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-22T22:49:36.348847"
+    },
+    {
+      "british": "football",
+      "american": "soccer",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-22T22:49:36.348848"
     }
   ],
-  "last_updated": "2026-12-22T20:20:54.078539"
+  "last_updated": "2026-12-22T22:49:36.348850"
 }
