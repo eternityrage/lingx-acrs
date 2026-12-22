@@ -11849,7 +11849,25 @@
       "american": "restroom",
       "category": "school and university",
       "generated_at": "2026-12-22T13:46:28.561564"
+    },
+    {
+      "british": "sweets",
+      "american": "candy",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-22T17:26:59.972476"
+    },
+    {
+      "british": "multiscreen",
+      "american": "split-screen",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-22T17:26:59.972489"
+    },
+    {
+      "british": "big screen",
+      "american": "movie screen",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-22T17:26:59.972490"
     }
   ],
-  "last_updated": "2026-12-22T13:46:28.561566"
+  "last_updated": "2026-12-22T17:26:59.972492"
 }
