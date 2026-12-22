@@ -11867,7 +11867,25 @@
       "american": "movie screen",
       "category": "entertainment and pop culture",
       "generated_at": "2026-12-22T17:26:59.972490"
+    },
+    {
+      "british": "car park",
+      "american": "parking lot",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-22T20:20:54.078526"
+    },
+    {
+      "british": "biscuit tin",
+      "american": "cookie tin",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-22T20:20:54.078536"
+    },
+    {
+      "british": "gatehouse",
+      "american": "guardhouse",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-22T20:20:54.078537"
     }
   ],
-  "last_updated": "2026-12-22T17:26:59.972492"
+  "last_updated": "2026-12-22T20:20:54.078539"
 }
