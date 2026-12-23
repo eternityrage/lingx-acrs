@@ -11975,7 +11975,25 @@
       "american": "vacation pay",
       "category": "workplace and business",
       "generated_at": "2026-12-23T19:45:05.464437"
+    },
+    {
+      "british": "candy floss",
+      "american": "cotton candy",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-23T22:39:53.863624"
+    },
+    {
+      "british": "crisps",
+      "american": "potato chips",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-23T22:39:53.863638"
+    },
+    {
+      "british": "panto",
+      "american": "musical",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-23T22:39:53.863639"
     }
   ],
-  "last_updated": "2026-12-23T19:45:05.464439"
+  "last_updated": "2026-12-23T22:39:53.863641"
 }
