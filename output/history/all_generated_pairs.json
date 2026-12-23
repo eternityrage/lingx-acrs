@@ -11957,7 +11957,25 @@
       "american": "hairpins",
       "category": "clothing and accessories",
       "generated_at": "2026-12-23T17:05:07.862214"
+    },
+    {
+      "british": "pay slip",
+      "american": "paystub",
+      "category": "workplace and business",
+      "generated_at": "2026-12-23T19:45:05.464425"
+    },
+    {
+      "british": "notice period",
+      "american": "notice",
+      "category": "workplace and business",
+      "generated_at": "2026-12-23T19:45:05.464436"
+    },
+    {
+      "british": "holiday pay",
+      "american": "vacation pay",
+      "category": "workplace and business",
+      "generated_at": "2026-12-23T19:45:05.464437"
     }
   ],
-  "last_updated": "2026-12-23T17:05:07.862215"
+  "last_updated": "2026-12-23T19:45:05.464439"
 }
