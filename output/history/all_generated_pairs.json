@@ -11921,7 +11921,25 @@
       "american": "preservative",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-23T07:58:40.430452"
+    },
+    {
+      "british": "spanner",
+      "american": "wrench",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-23T13:27:56.613608"
+    },
+    {
+      "british": "sticky tape",
+      "american": "duct tape",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-23T13:27:56.613620"
+    },
+    {
+      "british": "filling knife",
+      "american": "putty knife",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-23T13:27:56.613621"
     }
   ],
-  "last_updated": "2026-12-23T07:58:40.430454"
+  "last_updated": "2026-12-23T13:27:56.613623"
 }
