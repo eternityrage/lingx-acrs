@@ -11903,7 +11903,25 @@
       "american": "soccer",
       "category": "leisure and hobbies",
       "generated_at": "2026-12-22T22:49:36.348848"
+    },
+    {
+      "british": "plaster",
+      "american": "bandage",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-23T07:58:40.430440"
+    },
+    {
+      "british": "dressing",
+      "american": "gauze",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-23T07:58:40.430450"
+    },
+    {
+      "british": "condom",
+      "american": "preservative",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-23T07:58:40.430452"
     }
   ],
-  "last_updated": "2026-12-22T22:49:36.348850"
+  "last_updated": "2026-12-23T07:58:40.430454"
 }
