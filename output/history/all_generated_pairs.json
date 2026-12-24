@@ -12065,7 +12065,25 @@
       "american": "track",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-24T19:43:18.341846"
+    },
+    {
+      "british": "broadcaster",
+      "american": "TV network",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-24T22:34:41.865646"
+    },
+    {
+      "british": "box office",
+      "american": "ticket counter",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-24T22:34:41.865655"
+    },
+    {
+      "british": "pantomime",
+      "american": "stage show",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-24T22:34:41.865656"
     }
   ],
-  "last_updated": "2026-12-24T19:43:18.341847"
+  "last_updated": "2026-12-24T22:34:41.865658"
 }
