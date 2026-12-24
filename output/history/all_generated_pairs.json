@@ -11993,7 +11993,25 @@
       "american": "musical",
       "category": "entertainment and pop culture",
       "generated_at": "2026-12-23T22:39:53.863639"
+    },
+    {
+      "british": "petrol",
+      "american": "gasoline",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-24T07:58:57.404645"
+    },
+    {
+      "british": "biscuit",
+      "american": "cookie",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-24T07:58:57.404653"
+    },
+    {
+      "british": "jumpers",
+      "american": "sweaters",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-24T07:58:57.404654"
     }
   ],
-  "last_updated": "2026-12-23T22:39:53.863641"
+  "last_updated": "2026-12-24T07:58:57.404656"
 }
