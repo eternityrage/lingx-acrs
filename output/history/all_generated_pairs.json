@@ -12011,7 +12011,25 @@
       "american": "sweaters",
       "category": "leisure and hobbies",
       "generated_at": "2026-12-24T07:58:57.404654"
+    },
+    {
+      "british": "ironmongery",
+      "american": "hardware store",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-24T13:34:52.234612"
+    },
+    {
+      "british": "mains",
+      "american": "outlet power",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-24T13:34:52.234622"
+    },
+    {
+      "british": "shed",
+      "american": "tool shed",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-24T13:34:52.234623"
     }
   ],
-  "last_updated": "2026-12-24T07:58:57.404656"
+  "last_updated": "2026-12-24T13:34:52.234625"
 }
