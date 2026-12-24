@@ -12029,7 +12029,25 @@
       "american": "tool shed",
       "category": "household tools and DIY",
       "generated_at": "2026-12-24T13:34:52.234623"
+    },
+    {
+      "british": "baking tray",
+      "american": "sheet pan",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-24T17:05:11.493213"
+    },
+    {
+      "british": "tsp",
+      "american": "teaspoon",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-24T17:05:11.493226"
+    },
+    {
+      "british": "dripping",
+      "american": "pan drippings",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-24T17:05:11.493227"
     }
   ],
-  "last_updated": "2026-12-24T13:34:52.234625"
+  "last_updated": "2026-12-24T17:05:11.493230"
 }
