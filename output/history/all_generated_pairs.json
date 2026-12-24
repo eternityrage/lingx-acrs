@@ -12047,7 +12047,25 @@
       "american": "pan drippings",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-24T17:05:11.493227"
+    },
+    {
+      "british": "train ticket",
+      "american": "rail ticket",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-24T19:43:18.341835"
+    },
+    {
+      "british": "return ticket",
+      "american": "round-trip ticket",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-24T19:43:18.341845"
+    },
+    {
+      "british": "platform",
+      "american": "track",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-24T19:43:18.341846"
     }
   ],
-  "last_updated": "2026-12-24T17:05:11.493230"
+  "last_updated": "2026-12-24T19:43:18.341847"
 }
