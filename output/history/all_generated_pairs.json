@@ -12119,7 +12119,25 @@
       "american": "substitution",
       "category": "sports and games",
       "generated_at": "2026-12-25T13:25:46.081131"
+    },
+    {
+      "british": "zebra crossing",
+      "american": "crosswalk",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-25T17:06:55.143902"
+    },
+    {
+      "british": "pavement",
+      "american": "sidewalk",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-25T17:06:55.143913"
+    },
+    {
+      "british": "tap",
+      "american": "faucet",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-25T17:06:55.143915"
     }
   ],
-  "last_updated": "2026-12-25T13:25:46.081135"
+  "last_updated": "2026-12-25T17:06:55.143917"
 }
