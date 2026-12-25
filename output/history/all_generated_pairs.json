@@ -12155,7 +12155,25 @@
       "american": "drugstore",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-25T19:30:14.658771"
+    },
+    {
+      "british": "goalkeeper",
+      "american": "goalie",
+      "category": "sports and games",
+      "generated_at": "2026-12-25T22:33:33.920146"
+    },
+    {
+      "british": "throw-in",
+      "american": "throw in",
+      "category": "sports and games",
+      "generated_at": "2026-12-25T22:33:33.920157"
+    },
+    {
+      "british": "substitute",
+      "american": "sub",
+      "category": "sports and games",
+      "generated_at": "2026-12-25T22:33:33.920158"
     }
   ],
-  "last_updated": "2026-12-25T19:30:14.658773"
+  "last_updated": "2026-12-25T22:33:33.920160"
 }
