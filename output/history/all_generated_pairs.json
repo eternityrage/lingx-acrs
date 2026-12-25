@@ -12083,7 +12083,25 @@
       "american": "stage show",
       "category": "entertainment and pop culture",
       "generated_at": "2026-12-24T22:34:41.865656"
+    },
+    {
+      "british": "lifts",
+      "american": "elevators",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-25T08:15:35.671982"
+    },
+    {
+      "british": "front garden",
+      "american": "front yard",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-25T08:15:35.671993"
+    },
+    {
+      "british": "communal hallway",
+      "american": "apartment hallway",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-25T08:15:35.671994"
     }
   ],
-  "last_updated": "2026-12-24T22:34:41.865658"
+  "last_updated": "2026-12-25T08:15:35.671996"
 }
