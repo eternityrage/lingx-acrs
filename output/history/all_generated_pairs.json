@@ -12137,7 +12137,25 @@
       "american": "faucet",
       "category": "street navigation and city life",
       "generated_at": "2026-12-25T17:06:55.143915"
+    },
+    {
+      "british": "antibiotic ointment",
+      "american": "antibiotic cream",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-25T19:30:14.658758"
+    },
+    {
+      "british": "medicine",
+      "american": "medication",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-25T19:30:14.658769"
+    },
+    {
+      "british": "pharmacy",
+      "american": "drugstore",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-25T19:30:14.658771"
     }
   ],
-  "last_updated": "2026-12-25T17:06:55.143917"
+  "last_updated": "2026-12-25T19:30:14.658773"
 }
