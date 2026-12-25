@@ -12101,7 +12101,25 @@
       "american": "apartment hallway",
       "category": "buildings and architecture",
       "generated_at": "2026-12-25T08:15:35.671994"
+    },
+    {
+      "british": "boot",
+      "american": "trunk",
+      "category": "sports and games",
+      "generated_at": "2026-12-25T13:25:46.081117"
+    },
+    {
+      "british": "line-out",
+      "american": "throw-in",
+      "category": "sports and games",
+      "generated_at": "2026-12-25T13:25:46.081130"
+    },
+    {
+      "british": "sub",
+      "american": "substitution",
+      "category": "sports and games",
+      "generated_at": "2026-12-25T13:25:46.081131"
     }
   ],
-  "last_updated": "2026-12-25T08:15:35.671996"
+  "last_updated": "2026-12-25T13:25:46.081135"
 }
