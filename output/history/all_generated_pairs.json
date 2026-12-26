@@ -12173,7 +12173,25 @@
       "american": "sub",
       "category": "sports and games",
       "generated_at": "2026-12-25T22:33:33.920158"
+    },
+    {
+      "british": "caravan",
+      "american": "trailer",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-26T07:55:08.935054"
+    },
+    {
+      "british": "railway",
+      "american": "railroad",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-26T07:55:08.935065"
+    },
+    {
+      "british": "holiday cottage",
+      "american": "vacation rental",
+      "category": "travel, train and holiday",
+      "generated_at": "2026-12-26T07:55:08.935066"
     }
   ],
-  "last_updated": "2026-12-25T22:33:33.920160"
+  "last_updated": "2026-12-26T07:55:08.935068"
 }
