@@ -12191,7 +12191,25 @@
       "american": "vacation rental",
       "category": "travel, train and holiday",
       "generated_at": "2026-12-26T07:55:08.935066"
+    },
+    {
+      "british": "postcode",
+      "american": "ZIP code",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-26T12:44:25.759226"
+    },
+    {
+      "british": "petrol station",
+      "american": "gas station",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-26T12:44:25.759237"
+    },
+    {
+      "british": "traffic lights",
+      "american": "stoplights",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-26T12:44:25.759238"
     }
   ],
-  "last_updated": "2026-12-26T07:55:08.935068"
+  "last_updated": "2026-12-26T12:44:25.759240"
 }
