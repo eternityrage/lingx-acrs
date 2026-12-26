@@ -12227,7 +12227,25 @@
       "american": "cabinet",
       "category": "everyday household objects",
       "generated_at": "2026-12-26T16:03:49.054313"
+    },
+    {
+      "british": "tin opener",
+      "american": "can opener",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-26T18:31:41.901745"
+    },
+    {
+      "british": "saucepan",
+      "american": "sauce pot",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-26T18:31:41.901755"
+    },
+    {
+      "british": "bottle",
+      "american": "jug",
+      "category": "kitchen and cooking",
+      "generated_at": "2026-12-26T18:31:41.901756"
     }
   ],
-  "last_updated": "2026-12-26T16:03:49.054314"
+  "last_updated": "2026-12-26T18:31:41.901757"
 }
