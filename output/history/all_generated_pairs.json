@@ -12209,7 +12209,25 @@
       "american": "stoplights",
       "category": "street navigation and city life",
       "generated_at": "2026-12-26T12:44:25.759238"
+    },
+    {
+      "british": "toilet roll",
+      "american": "bathroom tissue",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-26T16:03:49.054300"
+    },
+    {
+      "british": "chimney",
+      "american": "fireplace",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-26T16:03:49.054312"
+    },
+    {
+      "british": "cupboard",
+      "american": "cabinet",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-26T16:03:49.054313"
     }
   ],
-  "last_updated": "2026-12-26T12:44:25.759240"
+  "last_updated": "2026-12-26T16:03:49.054314"
 }
