@@ -12281,7 +12281,25 @@
       "american": "screwdriver kit",
       "category": "household tools and DIY",
       "generated_at": "2026-12-27T08:49:09.420082"
+    },
+    {
+      "british": "aluminium",
+      "american": "aluminum",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-27T12:55:52.175650"
+    },
+    {
+      "british": "render",
+      "american": "stucco",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-27T12:55:52.175658"
+    },
+    {
+      "british": "bifold doors",
+      "american": "bi-fold doors",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-27T12:55:52.175659"
     }
   ],
-  "last_updated": "2026-12-27T08:49:09.420084"
+  "last_updated": "2026-12-27T12:55:52.175661"
 }
