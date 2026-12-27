@@ -12317,7 +12317,25 @@
       "american": "eraser",
       "category": "stationery and desk items",
       "generated_at": "2026-12-27T16:50:23.366226"
+    },
+    {
+      "british": "nappy",
+      "american": "diaper",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-27T18:38:33.292565"
+    },
+    {
+      "british": "cot",
+      "american": "crib",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-27T18:38:33.292575"
+    },
+    {
+      "british": "pram",
+      "american": "stroller",
+      "category": "baby and parenting",
+      "generated_at": "2026-12-27T18:38:33.292576"
     }
   ],
-  "last_updated": "2026-12-27T16:50:23.366227"
+  "last_updated": "2026-12-27T18:38:33.292578"
 }
