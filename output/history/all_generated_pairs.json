@@ -12263,7 +12263,25 @@
       "american": "internship",
       "category": "workplace and business",
       "generated_at": "2026-12-26T21:29:51.317955"
+    },
+    {
+      "british": "mains cable",
+      "american": "power cord",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-27T08:49:09.420068"
+    },
+    {
+      "british": "torque wrench",
+      "american": "click-type wrench",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-27T08:49:09.420080"
+    },
+    {
+      "british": "screwdriver set",
+      "american": "screwdriver kit",
+      "category": "household tools and DIY",
+      "generated_at": "2026-12-27T08:49:09.420082"
     }
   ],
-  "last_updated": "2026-12-26T21:29:51.317957"
+  "last_updated": "2026-12-27T08:49:09.420084"
 }
