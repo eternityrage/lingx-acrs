@@ -12335,7 +12335,25 @@
       "american": "stroller",
       "category": "baby and parenting",
       "generated_at": "2026-12-27T18:38:33.292576"
+    },
+    {
+      "british": "bath mat",
+      "american": "bathroom rug",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-27T21:57:33.224604"
+    },
+    {
+      "british": "cotton buds",
+      "american": "cotton swabs",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-27T21:57:33.224616"
+    },
+    {
+      "british": "bin",
+      "american": "trash can",
+      "category": "bathroom and toiletries",
+      "generated_at": "2026-12-27T21:57:33.224617"
     }
   ],
-  "last_updated": "2026-12-27T18:38:33.292578"
+  "last_updated": "2026-12-27T21:57:33.224619"
 }
