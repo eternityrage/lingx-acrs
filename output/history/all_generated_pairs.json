@@ -12299,7 +12299,25 @@
       "american": "bi-fold doors",
       "category": "buildings and architecture",
       "generated_at": "2026-12-27T12:55:52.175659"
+    },
+    {
+      "british": "drawing pin",
+      "american": "thumbtack",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-27T16:50:23.366213"
+    },
+    {
+      "british": "fountain pen",
+      "american": "rollerball pen",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-27T16:50:23.366225"
+    },
+    {
+      "british": "rubber",
+      "american": "eraser",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-27T16:50:23.366226"
     }
   ],
-  "last_updated": "2026-12-27T12:55:52.175661"
+  "last_updated": "2026-12-27T16:50:23.366227"
 }
