@@ -12371,7 +12371,25 @@
       "american": "eggplant",
       "category": "food and sweets",
       "generated_at": "2026-12-28T08:56:36.864461"
+    },
+    {
+      "british": "leggings",
+      "american": "tights",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-28T16:00:41.321516"
+    },
+    {
+      "british": "brolly",
+      "american": "umbrella",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-28T16:00:41.321529"
+    },
+    {
+      "british": "zip",
+      "american": "zipper",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-28T16:00:41.321530"
     }
   ],
-  "last_updated": "2026-12-28T08:56:36.864463"
+  "last_updated": "2026-12-28T16:00:41.321532"
 }
