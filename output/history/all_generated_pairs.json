@@ -12407,7 +12407,25 @@
       "american": "lecture hall",
       "category": "school and university",
       "generated_at": "2026-12-28T20:39:36.298436"
+    },
+    {
+      "british": "windscreen",
+      "american": "windshield",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-28T23:35:04.431988"
+    },
+    {
+      "british": "lift shaft",
+      "american": "elevator shaft",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-28T23:35:04.432003"
+    },
+    {
+      "british": "timber framing",
+      "american": "wood framing",
+      "category": "buildings and architecture",
+      "generated_at": "2026-12-28T23:35:04.432004"
     }
   ],
-  "last_updated": "2026-12-28T20:39:36.298437"
+  "last_updated": "2026-12-28T23:35:04.432006"
 }
