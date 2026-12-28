@@ -12353,7 +12353,25 @@
       "american": "trash can",
       "category": "bathroom and toiletries",
       "generated_at": "2026-12-27T21:57:33.224617"
+    },
+    {
+      "british": "sweets",
+      "american": "candy",
+      "category": "food and sweets",
+      "generated_at": "2026-12-28T08:56:36.864450"
+    },
+    {
+      "british": "bake",
+      "american": "casserole",
+      "category": "food and sweets",
+      "generated_at": "2026-12-28T08:56:36.864460"
+    },
+    {
+      "british": "aubergine",
+      "american": "eggplant",
+      "category": "food and sweets",
+      "generated_at": "2026-12-28T08:56:36.864461"
     }
   ],
-  "last_updated": "2026-12-27T21:57:33.224619"
+  "last_updated": "2026-12-28T08:56:36.864463"
 }
