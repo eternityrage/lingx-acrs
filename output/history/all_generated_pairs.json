@@ -12497,7 +12497,25 @@
       "american": "latex paint",
       "category": "household tools and DIY",
       "generated_at": "2026-12-29T17:46:14.467651"
+    },
+    {
+      "british": "envelope",
+      "american": "mailing envelope",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-29T21:00:08.867864"
+    },
+    {
+      "british": "fountain pen",
+      "american": "pen",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-29T21:00:08.867876"
+    },
+    {
+      "british": "letter opener",
+      "american": "paper knife",
+      "category": "stationery and desk items",
+      "generated_at": "2026-12-29T21:00:08.867879"
     }
   ],
-  "last_updated": "2026-12-29T17:46:14.467652"
+  "last_updated": "2026-12-29T21:00:08.867883"
 }
