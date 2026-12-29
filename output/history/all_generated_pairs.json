@@ -12443,7 +12443,25 @@
       "american": "bandage",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-29T01:33:59.978084"
+    },
+    {
+      "british": "cheque",
+      "american": "check",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-29T08:54:28.208878"
+    },
+    {
+      "british": "direct debit",
+      "american": "automatic payment",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-29T08:54:28.208892"
+    },
+    {
+      "british": "store cupboard",
+      "american": "pantry",
+      "category": "money, shopping and banking",
+      "generated_at": "2026-12-29T08:54:28.208894"
     }
   ],
-  "last_updated": "2026-12-29T01:33:59.978086"
+  "last_updated": "2026-12-29T08:54:28.208896"
 }
