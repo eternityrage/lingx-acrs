@@ -12461,7 +12461,25 @@
       "american": "pantry",
       "category": "money, shopping and banking",
       "generated_at": "2026-12-29T08:54:28.208894"
+    },
+    {
+      "british": "garden path",
+      "american": "walkway",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-29T14:48:36.002852"
+    },
+    {
+      "british": "hedgerow",
+      "american": "hedge",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-29T14:48:36.002863"
+    },
+    {
+      "british": "compost bin",
+      "american": "compost container",
+      "category": "gardening and outdoors",
+      "generated_at": "2026-12-29T14:48:36.002865"
     }
   ],
-  "last_updated": "2026-12-29T08:54:28.208896"
+  "last_updated": "2026-12-29T14:48:36.002867"
 }
