@@ -12515,7 +12515,25 @@
       "american": "paper knife",
       "category": "stationery and desk items",
       "generated_at": "2026-12-29T21:00:08.867879"
+    },
+    {
+      "british": "chemist",
+      "american": "pharmacy",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-29T23:12:37.686959"
+    },
+    {
+      "british": "surgery",
+      "american": "clinic",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-29T23:12:37.686967"
+    },
+    {
+      "british": "ward",
+      "american": "unit",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-29T23:12:37.686968"
     }
   ],
-  "last_updated": "2026-12-29T21:00:08.867883"
+  "last_updated": "2026-12-29T23:12:37.686969"
 }
