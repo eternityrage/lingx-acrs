@@ -12425,7 +12425,25 @@
       "american": "wood framing",
       "category": "buildings and architecture",
       "generated_at": "2026-12-28T23:35:04.432004"
+    },
+    {
+      "british": "prescription",
+      "american": "Rx",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-29T01:33:59.978069"
+    },
+    {
+      "british": "hospital ward",
+      "american": "hospital unit",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-29T01:33:59.978083"
+    },
+    {
+      "british": "sterile dressing",
+      "american": "bandage",
+      "category": "medical and pharmacy",
+      "generated_at": "2026-12-29T01:33:59.978084"
     }
   ],
-  "last_updated": "2026-12-28T23:35:04.432006"
+  "last_updated": "2026-12-29T01:33:59.978086"
 }
