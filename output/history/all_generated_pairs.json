@@ -12569,7 +12569,25 @@
       "american": "molasses",
       "category": "food and sweets",
       "generated_at": "2026-12-30T13:56:34.107501"
+    },
+    {
+      "british": "pedestrian crossing",
+      "american": "crosswalk",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-30T17:30:27.189183"
+    },
+    {
+      "british": "dual carriageway",
+      "american": "divided highway",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-30T17:30:27.189192"
+    },
+    {
+      "british": "car park",
+      "american": "parking lot",
+      "category": "street navigation and city life",
+      "generated_at": "2026-12-30T17:30:27.189194"
     }
   ],
-  "last_updated": "2026-12-30T13:56:34.107502"
+  "last_updated": "2026-12-30T17:30:27.189195"
 }
