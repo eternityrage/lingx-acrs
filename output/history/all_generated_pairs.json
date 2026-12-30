@@ -12587,7 +12587,25 @@
       "american": "parking lot",
       "category": "street navigation and city life",
       "generated_at": "2026-12-30T17:30:27.189194"
+    },
+    {
+      "british": "baking powder",
+      "american": "self-rising flour",
+      "category": "food and sweets",
+      "generated_at": "2026-12-30T20:29:14.596546"
+    },
+    {
+      "british": "pudding",
+      "american": "dessert",
+      "category": "food and sweets",
+      "generated_at": "2026-12-30T20:29:14.596555"
+    },
+    {
+      "british": "mince pie",
+      "american": "mince tart",
+      "category": "food and sweets",
+      "generated_at": "2026-12-30T20:29:14.596556"
     }
   ],
-  "last_updated": "2026-12-30T17:30:27.189195"
+  "last_updated": "2026-12-30T20:29:14.596558"
 }
