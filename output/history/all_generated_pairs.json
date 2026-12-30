@@ -12551,7 +12551,25 @@
       "american": "closet",
       "category": "everyday household objects",
       "generated_at": "2026-12-30T08:46:04.426221"
+    },
+    {
+      "british": "biscuits",
+      "american": "cookies",
+      "category": "food and sweets",
+      "generated_at": "2026-12-30T13:56:34.107489"
+    },
+    {
+      "british": "candyfloss",
+      "american": "cotton candy",
+      "category": "food and sweets",
+      "generated_at": "2026-12-30T13:56:34.107500"
+    },
+    {
+      "british": "treacle",
+      "american": "molasses",
+      "category": "food and sweets",
+      "generated_at": "2026-12-30T13:56:34.107501"
     }
   ],
-  "last_updated": "2026-12-30T08:46:04.426226"
+  "last_updated": "2026-12-30T13:56:34.107502"
 }
