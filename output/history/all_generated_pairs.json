@@ -12533,7 +12533,25 @@
       "american": "unit",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-29T23:12:37.686968"
+    },
+    {
+      "british": "tin",
+      "american": "can",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-30T08:46:04.426209"
+    },
+    {
+      "british": "kitchen bin",
+      "american": "trash can",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-30T08:46:04.426219"
+    },
+    {
+      "british": "wardrobe",
+      "american": "closet",
+      "category": "everyday household objects",
+      "generated_at": "2026-12-30T08:46:04.426221"
     }
   ],
-  "last_updated": "2026-12-29T23:12:37.686969"
+  "last_updated": "2026-12-30T08:46:04.426226"
 }
