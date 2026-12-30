@@ -12605,7 +12605,25 @@
       "american": "mince tart",
       "category": "food and sweets",
       "generated_at": "2026-12-30T20:29:14.596556"
+    },
+    {
+      "british": "chips",
+      "american": "French fries",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-30T23:22:01.123052"
+    },
+    {
+      "british": "queue",
+      "american": "line",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-30T23:22:01.123064"
+    },
+    {
+      "british": "panto",
+      "american": "kids show",
+      "category": "entertainment and pop culture",
+      "generated_at": "2026-12-30T23:22:01.123065"
     }
   ],
-  "last_updated": "2026-12-30T20:29:14.596558"
+  "last_updated": "2026-12-30T23:22:01.123067"
 }
