@@ -12659,7 +12659,25 @@
       "american": "pantyhose",
       "category": "clothing and accessories",
       "generated_at": "2026-12-31T14:10:47.947792"
+    },
+    {
+      "british": "staff room",
+      "american": "teachers' lounge",
+      "category": "workplace and business",
+      "generated_at": "2026-12-31T17:44:41.621853"
+    },
+    {
+      "british": "forecourt",
+      "american": "front lot",
+      "category": "workplace and business",
+      "generated_at": "2026-12-31T17:44:41.621865"
+    },
+    {
+      "british": "unit trust",
+      "american": "mutual fund",
+      "category": "workplace and business",
+      "generated_at": "2026-12-31T17:44:41.621866"
     }
   ],
-  "last_updated": "2026-12-31T14:10:47.947794"
+  "last_updated": "2026-12-31T17:44:41.621868"
 }
