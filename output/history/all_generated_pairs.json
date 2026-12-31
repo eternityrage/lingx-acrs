@@ -12641,7 +12641,25 @@
       "american": "stove",
       "category": "kitchen and cooking",
       "generated_at": "2026-12-31T08:42:37.319631"
+    },
+    {
+      "british": "jumper",
+      "american": "sweater",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-31T14:10:47.947781"
+    },
+    {
+      "british": "trainers",
+      "american": "sneakers",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-31T14:10:47.947790"
+    },
+    {
+      "british": "tights",
+      "american": "pantyhose",
+      "category": "clothing and accessories",
+      "generated_at": "2026-12-31T14:10:47.947792"
     }
   ],
-  "last_updated": "2026-12-31T08:42:37.319633"
+  "last_updated": "2026-12-31T14:10:47.947794"
 }
