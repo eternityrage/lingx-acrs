@@ -12677,7 +12677,25 @@
       "american": "mutual fund",
       "category": "workplace and business",
       "generated_at": "2026-12-31T17:44:41.621866"
+    },
+    {
+      "british": "skittles",
+      "american": "bowling",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-31T20:44:41.806051"
+    },
+    {
+      "british": "tennis",
+      "american": "pickleball",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-31T20:44:41.806062"
+    },
+    {
+      "british": "bonfire",
+      "american": "campfire",
+      "category": "leisure and hobbies",
+      "generated_at": "2026-12-31T20:44:41.806064"
     }
   ],
-  "last_updated": "2026-12-31T17:44:41.621868"
+  "last_updated": "2026-12-31T20:44:41.806066"
 }
