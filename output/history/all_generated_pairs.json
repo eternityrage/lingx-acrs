@@ -12767,7 +12767,25 @@
       "american": "dinner roll",
       "category": "kitchen and cooking",
       "generated_at": "2027-01-01T17:58:31.453466"
+    },
+    {
+      "british": "terraced house",
+      "american": "row house",
+      "category": "buildings and architecture",
+      "generated_at": "2027-01-01T21:29:30.327691"
+    },
+    {
+      "british": "windsor chair",
+      "american": "director chair",
+      "category": "buildings and architecture",
+      "generated_at": "2027-01-01T21:29:30.327701"
+    },
+    {
+      "british": "billiard table",
+      "american": "pool table",
+      "category": "buildings and architecture",
+      "generated_at": "2027-01-01T21:29:30.327703"
     }
   ],
-  "last_updated": "2027-01-01T17:58:31.453468"
+  "last_updated": "2027-01-01T21:29:30.327704"
 }
