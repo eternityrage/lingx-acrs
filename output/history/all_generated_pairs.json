@@ -12713,7 +12713,25 @@
       "american": "acetaminophen",
       "category": "medical and pharmacy",
       "generated_at": "2026-12-31T23:14:50.759369"
+    },
+    {
+      "british": "full-time",
+      "american": "overtime",
+      "category": "sports and games",
+      "generated_at": "2027-01-01T08:58:48.698372"
+    },
+    {
+      "british": "substitute",
+      "american": "replacement",
+      "category": "sports and games",
+      "generated_at": "2027-01-01T08:58:48.698384"
+    },
+    {
+      "british": "corner flag",
+      "american": "corner post",
+      "category": "sports and games",
+      "generated_at": "2027-01-01T08:58:48.698386"
     }
   ],
-  "last_updated": "2026-12-31T23:14:50.759371"
+  "last_updated": "2027-01-01T08:58:48.698388"
 }
