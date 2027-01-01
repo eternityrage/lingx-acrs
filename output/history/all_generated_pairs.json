@@ -12785,7 +12785,25 @@
       "american": "pool table",
       "category": "buildings and architecture",
       "generated_at": "2027-01-01T21:29:30.327703"
+    },
+    {
+      "british": "candy floss",
+      "american": "cotton candy",
+      "category": "entertainment and pop culture",
+      "generated_at": "2027-01-01T23:20:35.095162"
+    },
+    {
+      "british": "panto",
+      "american": "broadway show",
+      "category": "entertainment and pop culture",
+      "generated_at": "2027-01-01T23:20:35.095170"
+    },
+    {
+      "british": "postcode",
+      "american": "ZIP code",
+      "category": "entertainment and pop culture",
+      "generated_at": "2027-01-01T23:20:35.095171"
     }
   ],
-  "last_updated": "2027-01-01T21:29:30.327704"
+  "last_updated": "2027-01-01T23:20:35.095173"
 }
