@@ -12731,7 +12731,25 @@
       "american": "corner post",
       "category": "sports and games",
       "generated_at": "2027-01-01T08:58:48.698386"
+    },
+    {
+      "british": "employer",
+      "american": "manager",
+      "category": "workplace and business",
+      "generated_at": "2027-01-01T14:46:16.552532"
+    },
+    {
+      "british": "company car",
+      "american": "fleet car",
+      "category": "workplace and business",
+      "generated_at": "2027-01-01T14:46:16.552542"
+    },
+    {
+      "british": "sick leave",
+      "american": "medical leave",
+      "category": "workplace and business",
+      "generated_at": "2027-01-01T14:46:16.552544"
     }
   ],
-  "last_updated": "2027-01-01T08:58:48.698388"
+  "last_updated": "2027-01-01T14:46:16.552546"
 }
