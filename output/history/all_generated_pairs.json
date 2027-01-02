@@ -12821,7 +12821,25 @@
       "american": "body wash",
       "category": "bathroom and toiletries",
       "generated_at": "2027-01-02T08:37:55.098628"
+    },
+    {
+      "british": "bathroom bin",
+      "american": "trash can",
+      "category": "everyday household objects",
+      "generated_at": "2027-01-02T13:21:18.512570"
+    },
+    {
+      "british": "cooker hood",
+      "american": "range hood",
+      "category": "everyday household objects",
+      "generated_at": "2027-01-02T13:21:18.512582"
+    },
+    {
+      "british": "larder",
+      "american": "pantry",
+      "category": "everyday household objects",
+      "generated_at": "2027-01-02T13:21:18.512584"
     }
   ],
-  "last_updated": "2027-01-02T08:37:55.098630"
+  "last_updated": "2027-01-02T13:21:18.512586"
 }
