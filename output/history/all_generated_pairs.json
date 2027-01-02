@@ -12803,7 +12803,25 @@
       "american": "ZIP code",
       "category": "entertainment and pop culture",
       "generated_at": "2027-01-01T23:20:35.095171"
+    },
+    {
+      "british": "bath mat",
+      "american": "bath rug",
+      "category": "bathroom and toiletries",
+      "generated_at": "2027-01-02T08:37:55.098617"
+    },
+    {
+      "british": "toilet roll",
+      "american": "toilet paper",
+      "category": "bathroom and toiletries",
+      "generated_at": "2027-01-02T08:37:55.098626"
+    },
+    {
+      "british": "shower gel",
+      "american": "body wash",
+      "category": "bathroom and toiletries",
+      "generated_at": "2027-01-02T08:37:55.098628"
     }
   ],
-  "last_updated": "2027-01-01T23:20:35.095173"
+  "last_updated": "2027-01-02T08:37:55.098630"
 }
